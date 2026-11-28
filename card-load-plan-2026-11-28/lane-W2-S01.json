@@ -1,0 +1,314 @@
+{
+ "schema": "library-load-lane@1",
+ "lane": "W2-S01",
+ "theme": "spells, draw, tutors + candidate promotion",
+ "label": "Card load 2026-11-28, W2-S01: spells, draw, tutors + candidate promotion",
+ "source": {
+  "handoff": "crankmagic-engine-card-load-handoff-2026-11-28.md",
+  "engine": "main fa7091a2",
+  "tiers": [
+   "T3",
+   "T4"
+  ]
+ },
+ "cards": [
+  {
+   "name": "Deadeye Navigator",
+   "tier": "T3",
+   "band": "C",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [
+    "soulbond"
+   ],
+   "gaps": [
+    "As long as Deadeye Navigator is paired with another creature, each of those creatures has \"{1}{U}: Exile this creature, then return it to the battlefield under your control.\""
+   ],
+   "forgeMissing": [
+    "option:RememberChanged(not built)",
+    "keyword:Soulbond(declared, no behavior)"
+   ]
+  },
+  {
+   "name": "Burgeoning",
+   "tier": "T3",
+   "band": "B",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever an opponent plays a land, you may put a land card from your hand onto the battlefield."
+   ],
+   "forgeMissing": [
+    "trigger:land played(declared, not built)"
+   ]
+  },
+  {
+   "name": "Comeuppance",
+   "tier": "T3",
+   "band": "B",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Prevent all damage that would be dealt to you and planeswalkers you control this turn by sources you don't control.",
+    "If damage from a creature source is prevented this way, Comeuppance deals that much damage to that creature.",
+    "If damage from a noncreature source is prevented this way, Comeuppance deals that much damage to the source's controller."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Elven Raft-Steerer",
+   "tier": "T3",
+   "band": "B",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Landfall — Whenever a land you control enters",
+    "choose one —",
+    "• Tap target creature an opponent controls.",
+    "• Untap target creature you control."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Pantlaza, Sun-Favored",
+   "tier": "T3",
+   "band": "B",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [
+    "discover"
+   ],
+   "gaps": [
+    "Whenever Pantlaza or another Dinosaur you control enters, you may discover X, where X is that creature's toughness.",
+    "Do this only once each turn. (Exile cards from the top of your library until you exile a nonland card with that mana value or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)"
+   ],
+   "forgeMissing": [
+    "api:discover(declared, not built)"
+   ]
+  },
+  {
+   "name": "Rocket Launcher",
+   "tier": "T3",
+   "band": "B",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{2}: This artifact deals 1 damage to any target.",
+    "Destroy this artifact at the beginning of the next end step.",
+    "Activate only if you've controlled this artifact continuously since the beginning of your most recent turn."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Shuri, Wakandan Inventor",
+   "tier": "T3",
+   "band": "B",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{1}, {T}: Target artifact you control becomes a copy of a second target artifact you control until end of turn, except it isn't legendary.",
+    "Activate only as a sorcery."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Temple Altisaur",
+   "tier": "T3",
+   "band": "B",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "If a source would deal damage to another Dinosaur you control, prevent all but 1 of that damage."
+   ],
+   "forgeMissing": [
+    "api:ReplaceDamage(unmapped)"
+   ]
+  },
+  {
+   "name": "U.S.S. Enterprise-D, Galaxy-Class",
+   "tier": "T3",
+   "band": "B",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever one or more charge counters are put on U.S.S.",
+    "Enterprise-D for the first time each turn, exile the top card of your library.",
+    "You may play that card this turn."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Apex Altisaur",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this creature enters, it fights up to one target creature you don't control.",
+    "Enrage — Whenever this creature is dealt damage, it fights up to one target creature you don't control."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Darkest Hour",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "All creatures are black."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Embermouth Sentinel",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "If you control a Dragon, put that card onto the battlefield tapped instead."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Gadwick, the Wizened",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When Gadwick enters, draw X cards.",
+    "Whenever you cast a blue spell, tap target nonland permanent an opponent controls."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Retreat to Coralhelm",
+   "tier": "T4",
+   "band": "B",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Landfall — Whenever a land you control enters",
+    "choose one —",
+    "• You may tap or untap target creature.",
+    "• Scry 1. (Look at the top card of your library. You may put that card on the bottom.)"
+   ],
+   "forgeMissing": [
+    "api:TapOrUntap(unmapped)"
+   ]
+  },
+  {
+   "name": "Runic Armasaur",
+   "tier": "T4",
+   "band": "B",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever an opponent activates an ability of a creature or land that isn't a mana ability, you may draw a card."
+   ],
+   "forgeMissing": [
+    "trigger:AbilityCast(unmapped)"
+   ]
+  },
+  {
+   "name": "Semblance Anvil",
+   "tier": "T4",
+   "band": "B",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Imprint — When this artifact enters, you may exile a nonland card from your hand.",
+    "Spells you cast that share a card type with the exiled card cost {2} less to cast."
+   ],
+   "forgeMissing": [
+    "option:Imprint(not built)"
+   ]
+  },
+  {
+   "name": "Trumpeting Carnosaur",
+   "tier": "T4",
+   "band": "B",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [
+    "discover"
+   ],
+   "gaps": [
+    "When this creature enters, discover 5.",
+    "{2}{R}, Discard this card: It deals 3 damage to target creature or planeswalker."
+   ],
+   "forgeMissing": [
+    "api:discover(declared, not built)"
+   ]
+  },
+  {
+   "name": "Thunderherd Migration",
+   "tier": "T4",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "As an additional cost to cast this spell, reveal a Dinosaur card from your hand or pay {1}."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Tribute Mage",
+   "tier": "T4",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this creature enters, you may search your library for an artifact card with mana value 2, reveal that card, put it into your hand, then shuffle."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Walking Atlas",
+   "tier": "T4",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{T}: You may put a land card from your hand onto the battlefield."
+   ],
+   "forgeMissing": []
+  }
+ ],
+ "review": [
+  {
+   "name": "Mugato",
+   "tier": "T3",
+   "theme": "review"
+  },
+  {
+   "name": "Topiary Panther",
+   "tier": "T3",
+   "theme": "review"
+  },
+  {
+   "name": "Muddle the Mixture",
+   "tier": "T4",
+   "theme": "review"
+  }
+ ]
+}

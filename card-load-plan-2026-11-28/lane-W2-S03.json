@@ -1,0 +1,329 @@
+{
+ "schema": "library-load-lane@1",
+ "lane": "W2-S03",
+ "theme": "stack, copies, counters, control + lands & mana",
+ "label": "Card load 2026-11-28, W2-S03: stack, copies, counters, control + lands & mana",
+ "source": {
+  "handoff": "crankmagic-engine-card-load-handoff-2026-11-28.md",
+  "engine": "main fa7091a2",
+  "tiers": [
+   "T3",
+   "T4"
+  ]
+ },
+ "cards": [
+  {
+   "name": "Confusticate and Bebother",
+   "tier": "T3",
+   "band": "B",
+   "theme": "stack",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Choose one —",
+    "• Counter target spell unless its controller pays {4}.",
+    "• Draw two cards, then discard a card."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Grand Architect",
+   "tier": "T3",
+   "band": "B",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{U}: Target artifact creature becomes blue until end of turn.",
+    "Tap an untapped blue creature you control: Add {C}{C}.",
+    "Spend this mana only to cast artifact spells or activate abilities of artifacts."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Kinnan, Bonder Prodigy",
+   "tier": "T3",
+   "band": "B",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever you tap a nonland permanent for mana, add one mana of any type that permanent produced.",
+    "{5}{G}{U}: Look at the top five cards of your library.",
+    "You may put a non-Human creature card from among them onto the battlefield.",
+    "Put the rest on the bottom of your library in a random order."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Staff of Compleation",
+   "tier": "T3",
+   "band": "B",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{T}, Pay 1 life: Destroy target permanent you own.",
+    "{T}, Pay 3 life: Proliferate.",
+    "{T}, Pay 4 life: Draw a card."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Wanderwine Prophets",
+   "tier": "T3",
+   "band": "B",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [
+    "extra turn"
+   ],
+   "gaps": [
+    "Champion a Merfolk (When this enters, sacrifice it unless you exile another Merfolk you control. When this leaves the battlefield, that card returns to the battlefield.)",
+    "Whenever this creature deals combat damage to a player, you may sacrifice a Merfolk.",
+    "If you do, take an extra turn after this one."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "We Say Thee Nay!",
+   "tier": "T3",
+   "band": "B",
+   "theme": "stack",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Teamwork 2 (As an additional cost to cast this spell, you may tap any number of creatures you control with total power 2 or more.)",
+    "Counter that spell unless its controller pays {4} instead if this spell was cast using teamwork."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Blighted Woodland",
+   "tier": "T3",
+   "band": "A",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{3}{G}, {T}, Sacrifice this land: Search your library for up to two basic land cards, put them onto the battlefield tapped, then shuffle."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Hydraulic Helper",
+   "tier": "T3",
+   "band": "A",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "This mana can't be spent to cast a nonartifact spell."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Pili-Pala",
+   "tier": "T3",
+   "band": "A",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{2}, {Q}: Add one mana of any color. ({Q} is the untap symbol.)"
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Ral's Reinforcements",
+   "tier": "T3",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Create two 1/1 blue and red Elemental creature tokens."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Saurian Explorer",
+   "tier": "T3",
+   "band": "A",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{6}: Create a tapped Planet land token named New Planet with \"{T}: Add one mana of any color.\" Activate only as a sorcery."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Selesnya Guildmage",
+   "tier": "T3",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{3}{G}: Create a 1/1 green Saproling creature token."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Song of the Worldsoul",
+   "tier": "T3",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever you cast a spell, populate. (Create a token that's a copy of a creature token you control.)"
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Tendershoot Dryad",
+   "tier": "T3",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "At the beginning of each upkeep, create a 1/1 green Saproling creature token.",
+    "Saprolings you control get +2/+2 as long as you have the city's blessing."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Expropriate",
+   "tier": "T4",
+   "band": "C",
+   "theme": "stack",
+   "compiler": "unknown",
+   "mechanics": [
+    "extra turn",
+    "vote"
+   ],
+   "gaps": [
+    "Council's dilemma — Starting with you, each player votes for time or money.",
+    "For each time vote, take an extra turn after this one.",
+    "For each money vote, choose a permanent owned by the voter and gain control of it."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Necromancy",
+   "tier": "T4",
+   "band": "C",
+   "theme": "stack",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "You may cast this spell as though it had flash.",
+    "If you cast it any time a sorcery couldn't have been cast, the controller of the permanent it becomes sacrifices it at the beginning of the next cleanup step.",
+    "When this enchantment enters, if it's on the battlefield, it becomes an Aura with \"enchant creature put onto the battlefield with Necromancy.\" Put target creature card from a graveyard onto the battlefield under your control and attach this enchantment to it.",
+    "When this enchantment leaves the battlefield, that creature's controller sacrifices it."
+   ],
+   "forgeMissing": [
+    "option:RememberChanged(not built)",
+    "option:RememberObjects(not built)",
+    "keyword:MayFlashSac(not declared)"
+   ]
+  },
+  {
+   "name": "Blast Zone",
+   "tier": "T4",
+   "band": "B",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "This land enters with a charge counter on it.",
+    "{X}{X}, {T}: Put X charge counters on this land.",
+    "{3}, {T}, Sacrifice this land: Destroy each nonland permanent with mana value equal to the number of charge counters on this land."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Nissa, Resurgent Animist",
+   "tier": "T4",
+   "band": "B",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Then if this is the second time this ability has resolved this turn, reveal cards from the top of your library until you reveal an Elf or Elemental card.",
+    "Put that card into your hand and the rest on the bottom of your library in a random order."
+   ],
+   "forgeMissing": [
+    "count:ResolvedThisTurn(not built)"
+   ]
+  },
+  {
+   "name": "Feather, the Redeemed",
+   "tier": "T4",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever you cast an instant or sorcery spell that targets a creature you control, exile that card instead of putting it into your graveyard as it resolves.",
+    "If you do, return it to your hand at the beginning of the next end step."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Jarad's Orders",
+   "tier": "T4",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Search your library for up to two creature cards and reveal them.",
+    "Put one into your hand and the other into your graveyard."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Leonin Relic-Warder",
+   "tier": "T4",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this creature enters, you may exile target artifact or enchantment."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Metalwork Colossus",
+   "tier": "T4",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "This spell costs {X} less to cast, where X is the total mana value of noncreature artifacts you control.",
+    "Sacrifice two artifacts: Return this card from your graveyard to your hand."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Swarm Intelligence",
+   "tier": "T4",
+   "band": "A",
+   "theme": "stack",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever you cast an instant or sorcery spell, you may copy that spell.",
+    "You may choose new targets for the copy."
+   ],
+   "forgeMissing": null
+  }
+ ],
+ "review": []
+}

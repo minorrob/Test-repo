@@ -1,0 +1,307 @@
+{
+ "schema": "library-load-lane@1",
+ "lane": "W1-S02",
+ "theme": "stack, copies, counters, control + tokens, counters, sacrifice",
+ "label": "Card load 2026-11-28, W1-S02: stack, copies, counters, control + tokens, counters, sacrifice",
+ "source": {
+  "handoff": "crankmagic-engine-card-load-handoff-2026-11-28.md",
+  "engine": "main fa7091a2",
+  "tiers": [
+   "T1",
+   "T2"
+  ]
+ },
+ "cards": [
+  {
+   "name": "Increasing Vengeance",
+   "tier": "T1",
+   "band": "C",
+   "theme": "stack",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Copy target instant or sorcery spell you control.",
+    "If this spell was cast from a graveyard, copy that spell twice instead.",
+    "You may choose new targets for the copies."
+   ],
+   "forgeMissing": [
+    "count:wasCastFromGraveyard(unknown)"
+   ]
+  },
+  {
+   "name": "Reiterate",
+   "tier": "T1",
+   "band": "C",
+   "theme": "stack",
+   "compiler": "unknown",
+   "mechanics": [
+    "buyback"
+   ],
+   "gaps": [
+    "Buyback {3} (You may pay an additional {3} as you cast this spell. If you do, put this card into your hand as it resolves.)"
+   ],
+   "forgeMissing": [
+    "keyword:Buyback(not declared)"
+   ]
+  },
+  {
+   "name": "Sea Gate Stormcaller",
+   "tier": "T1",
+   "band": "C",
+   "theme": "stack",
+   "compiler": "unknown",
+   "mechanics": [
+    "kicker"
+   ],
+   "gaps": [
+    "Kicker {4}{U}",
+    "When this creature enters, copy the next instant or sorcery spell with mana value 2 or less you cast this turn when you cast it.",
+    "If this creature was kicked, copy that spell twice instead.",
+    "You may choose new targets for the copies."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Mind's Desire",
+   "tier": "T1",
+   "band": "B",
+   "theme": "stack",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Shuffle your library.",
+    "Then exile the top card of your library.",
+    "Until end of turn, you may play that card without paying its mana cost."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Naru Meha, Master Wizard",
+   "tier": "T1",
+   "band": "B",
+   "theme": "stack",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When Naru Meha enters, copy target instant or sorcery spell you control.",
+    "You may choose new targets for the copy.",
+    "Other Wizards you control get +1/+1."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Voidmage Prodigy",
+   "tier": "T1",
+   "band": "B",
+   "theme": "stack",
+   "compiler": "unknown",
+   "mechanics": [
+    "morph"
+   ],
+   "gaps": [
+    "{U}{U}, Sacrifice a Wizard: Counter target spell.",
+    "Morph {U} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)"
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Harbinger of the Tides",
+   "tier": "T1",
+   "band": "A",
+   "theme": "stack",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "You may cast this spell as though it had flash if you pay {2} more to cast it. (You may cast it any time you could cast an instant.)",
+    "When this creature enters, you may return target tapped creature an opponent controls to its owner's hand."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Merchant Scroll",
+   "tier": "T1",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Search your library for a blue instant card, reveal that card, put it into your hand, then shuffle."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Naban, Dean of Iteration",
+   "tier": "T1",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "If a Wizard you control entering causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Patron Wizard",
+   "tier": "T1",
+   "band": "A",
+   "theme": "stack",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Tap an untapped Wizard you control: Counter target spell unless its controller pays {1}."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Riptide Laboratory",
+   "tier": "T1",
+   "band": "A",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{1}{U}, {T}: Return target Wizard you control to its owner's hand."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Runaway Steam-Kin",
+   "tier": "T1",
+   "band": "A",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever you cast a red spell, if this creature has fewer than three +1/+1 counters on it, put a +1/+1 counter on this creature.",
+    "Remove three +1/+1 counters from this creature: Add {R}{R}{R}."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Sea Gate Oracle",
+   "tier": "T1",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this creature enters, look at the top two cards of your library.",
+    "Put one of them into your hand and the other on the bottom of your library."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Solve the Equation",
+   "tier": "T1",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Search your library for an instant or sorcery card, reveal it, put it into your hand, then shuffle."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Birchlore Rangers",
+   "tier": "T2",
+   "band": "B",
+   "theme": "stack",
+   "compiler": "unknown",
+   "mechanics": [
+    "morph"
+   ],
+   "gaps": [
+    "Tap two untapped Elves you control: Add one mana of any color.",
+    "Morph {G} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)"
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Basking Broodscale",
+   "tier": "T2",
+   "band": "A",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever one or more +1/+1 counters are put on this creature, you may create a 0/1 colorless Eldrazi Spawn creature token with \"Sacrifice this token: Add {C}.\""
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Elvish Harbinger",
+   "tier": "T2",
+   "band": "A",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this creature enters, you may search your library for an Elf card, reveal it, then shuffle and put that card on top."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Fling",
+   "tier": "T2",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Fling deals damage equal to the sacrificed creature's power to any target."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Good-Fortune Unicorn",
+   "tier": "T2",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever another creature you control enters, put a +1/+1 counter on that creature."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Herd Baloth",
+   "tier": "T2",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever one or more +1/+1 counters are put on this creature, you may create a 4/4 green Beast creature token."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Ivy Lane Denizen",
+   "tier": "T2",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever another green creature you control enters, put a +1/+1 counter on target creature."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Scurry Oak",
+   "tier": "T2",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever one or more +1/+1 counters are put on this creature, you may create a 1/1 green Squirrel creature token."
+   ],
+   "forgeMissing": []
+  }
+ ],
+ "review": []
+}

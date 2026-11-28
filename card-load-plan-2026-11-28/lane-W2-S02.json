@@ -1,0 +1,330 @@
+{
+ "schema": "library-load-lane@1",
+ "lane": "W2-S02",
+ "theme": "combat & equipment + graveyard & recursion",
+ "label": "Card load 2026-11-28, W2-S02: combat & equipment + graveyard & recursion",
+ "source": {
+  "handoff": "crankmagic-engine-card-load-handoff-2026-11-28.md",
+  "engine": "main fa7091a2",
+  "tiers": [
+   "T3",
+   "T4"
+  ]
+ },
+ "cards": [
+  {
+   "name": "Titan of Industry",
+   "tier": "T3",
+   "band": "C",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this creature enters",
+    "choose two —",
+    "• Destroy target artifact or enchantment.",
+    "• Target player gains 5 life.",
+    "• Create a 4/4 green Rhino Warrior creature token.",
+    "• Put a shield counter on a creature you control."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Akiri, Fearless Voyager",
+   "tier": "T3",
+   "band": "B",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever you attack a player with one or more equipped creatures, draw a card.",
+    "{W}: You may unattach an Equipment from a creature you control.",
+    "If you do, tap that creature and it gains indestructible until end of turn."
+   ],
+   "forgeMissing": [
+    "api:Unattach(unmapped)"
+   ]
+  },
+  {
+   "name": "Bruenor Battlehammer",
+   "tier": "T3",
+   "band": "B",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Each creature you control gets +2/+0 for each Equipment attached to it.",
+    "You may pay {0} rather than pay the equip cost of the first equip ability you activate each turn."
+   ],
+   "forgeMissing": [
+    "count:ThisTurnActivated(not built)"
+   ]
+  },
+  {
+   "name": "Klauth, Unrivaled Ancient",
+   "tier": "T3",
+   "band": "B",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever Klauth attacks, add X mana in any combination of colors, where X is the total power of attacking creatures.",
+    "Spend this mana only to cast spells.",
+    "Until end of turn, you don't lose this mana as steps and phases end."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Kogla, the Titan Ape",
+   "tier": "T3",
+   "band": "B",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When Kogla enters, it fights up to one target creature you don't control.",
+    "Whenever Kogla attacks, destroy target artifact or enchantment defending player controls.",
+    "{1}{G}: Return target Human you control to its owner's hand.",
+    "Kogla gains indestructible until end of turn."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Spore Frog",
+   "tier": "T3",
+   "band": "B",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Sacrifice this creature: Prevent all combat damage that would be dealt this turn."
+   ],
+   "forgeMissing": [
+    "api:Fog(unmapped)"
+   ]
+  },
+  {
+   "name": "Neoform",
+   "tier": "T3",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Search your library for a creature card with mana value equal to 1 plus the sacrificed creature's mana value, put that card onto the battlefield with an additional +1/+1 counter on it, then shuffle."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Noose Constrictor",
+   "tier": "T3",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Discard a card: This creature gets +1/+1 until end of turn."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Novice Inspector",
+   "tier": "T3",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this creature enters, investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")"
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Oblivion Crown",
+   "tier": "T3",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Enchanted creature has \"Discard a card: This creature gets +1/+1 until end of turn.\""
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Quicksilver Amulet",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{4}, {T}: You may put a creature card from your hand onto the battlefield."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Seeker of Skybreak",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{T}: Untap target creature."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Stroke of Genius",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Target player draws X cards."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Sylvan Reclamation",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Exile up to two target artifacts and/or enchantments."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "World Shaper",
+   "tier": "T3",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever this creature attacks, you may mill three cards.",
+    "When this creature dies, return all land cards from your graveyard to the battlefield tapped."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Bonehoard Dracosaur",
+   "tier": "T4",
+   "band": "C",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "At the beginning of your upkeep, exile the top two cards of your library.",
+    "You may play them this turn.",
+    "If you exiled a land card this way, create a 3/1 red Dinosaur creature token.",
+    "If you exiled a nonland card this way, create a Treasure token."
+   ],
+   "forgeMissing": [
+    "option:MayPlay(not built)",
+    "option:RememberChanged(not built)",
+    "option:RememberObjects(not built)"
+   ]
+  },
+  {
+   "name": "Palani's Hatcher",
+   "tier": "T4",
+   "band": "B",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Other Dinosaurs you control have haste.",
+    "When this creature enters, create two 0/1 green Dinosaur Egg creature tokens.",
+    "At the beginning of combat on your turn, if you control one or more Eggs, sacrifice an Egg, then create a 3/3 green Dinosaur creature token."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Treasonous Ogre",
+   "tier": "T4",
+   "band": "B",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [
+    "dethrone"
+   ],
+   "gaps": [
+    "Pay 3 life: Add {R}."
+   ],
+   "forgeMissing": [
+    "keyword:Dethrone(declared, no behavior)"
+   ]
+  },
+  {
+   "name": "Zacama, Primal Calamity",
+   "tier": "T4",
+   "band": "B",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When Zacama enters, if you cast it, untap all lands you control.",
+    "{2}{R}: Zacama deals 3 damage to target creature.",
+    "{2}{G}: Destroy target artifact or enchantment.",
+    "{2}{W}: You gain 3 life."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Atzocan Seer",
+   "tier": "T4",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Sacrifice this creature: Return target Dinosaur card from your graveyard to your hand."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Conjurer's Bauble",
+   "tier": "T4",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{T}, Sacrifice this artifact: Put up to one target card from your graveyard on the bottom of your library.",
+    "Draw a card."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Faith's Reward",
+   "tier": "T4",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Return to the battlefield all permanent cards in your graveyard that were put there from the battlefield this turn."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Razaketh, the Foulblooded",
+   "tier": "T4",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Pay 2 life, Sacrifice another creature: Search your library for a card, put that card into your hand, then shuffle."
+   ],
+   "forgeMissing": []
+  }
+ ],
+ "review": []
+}

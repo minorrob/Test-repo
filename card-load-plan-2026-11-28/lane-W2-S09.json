@@ -1,0 +1,373 @@
+{
+ "schema": "library-load-lane@1",
+ "lane": "W2-S09",
+ "theme": "tokens, counters, sacrifice + spells, draw, tutors",
+ "label": "Card load 2026-11-28, W2-S09: tokens, counters, sacrifice + spells, draw, tutors",
+ "source": {
+  "handoff": "crankmagic-engine-card-load-handoff-2026-11-28.md",
+  "engine": "main fa7091a2",
+  "tiers": [
+   "T3",
+   "T4"
+  ]
+ },
+ "cards": [
+  {
+   "name": "Abzan Falconer",
+   "tier": "T3",
+   "band": "C",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [
+    "outlast"
+   ],
+   "gaps": [
+    "Outlast {W} ({W}, {T}: Put a +1/+1 counter on this creature. Outlast only as a sorcery.)"
+   ],
+   "forgeMissing": [
+    "keyword:Outlast(not declared)"
+   ]
+  },
+  {
+   "name": "Rite of Replication",
+   "tier": "T3",
+   "band": "C",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [
+    "kicker"
+   ],
+   "gaps": [
+    "Kicker {5} (You may pay an additional {5} as you cast this spell.)",
+    "Create a token that's a copy of target creature.",
+    "If this spell was kicked, create five of those tokens instead."
+   ],
+   "forgeMissing": [
+    "count:Kicked(not built)"
+   ]
+  },
+  {
+   "name": "Luminarch Ascension",
+   "tier": "T3",
+   "band": "B",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "At the beginning of each opponent's end step, if you didn't lose life this turn, you may put a quest counter on this enchantment. (Damage causes loss of life.)",
+    "{1}{W}: Create a 4/4 white Angel creature token with flying.",
+    "Activate only if this enchantment has four or more quest counters on it."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Mycoloth",
+   "tier": "T3",
+   "band": "B",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [
+    "devour"
+   ],
+   "gaps": [
+    "Devour 2 (As this creature enters, you may sacrifice any number of creatures. It enters with twice that many +1/+1 counters on it.)",
+    "At the beginning of your upkeep, create a 1/1 green Saproling creature token for each +1/+1 counter on this creature."
+   ],
+   "forgeMissing": [
+    "keyword:Devour(declared, no behavior)"
+   ]
+  },
+  {
+   "name": "Regna, the Redeemer",
+   "tier": "T3",
+   "band": "B",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Partner with Krav",
+    "the Unredeemed (When this creature enters, target player may put Krav into their hand from their library, then shuffle.)",
+    "At the beginning of each end step, if your team gained life this turn, create two 1/1 white Warrior creature tokens."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Jaya's Immolating Inferno",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "(You may cast a legendary sorcery only if you control a legendary creature or planeswalker.)",
+    "Jaya's Immolating Inferno deals X damage to each of up to three targets."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Magnetic Snuffler",
+   "tier": "T3",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this creature enters, return target Equipment card from your graveyard to the battlefield attached to this creature.",
+    "Whenever you sacrifice an artifact, put a +1/+1 counter on this creature."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Mizzix of the Izmagnus",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever you cast an instant or sorcery spell with mana value greater than the number of experience counters you have, you get an experience counter.",
+    "Instant and sorcery spells you cast cost {1} less to cast for each experience counter you have."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Mnemonic Wall",
+   "tier": "T3",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this creature enters, you may return target instant or sorcery card from your graveyard to your hand."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Multani, Yavimaya's Avatar",
+   "tier": "T3",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Multani gets +1/+1 for each land you control and each land card in your graveyard.",
+    "{1}{G}, Return two lands you control to their owner's hand: Return this card from your graveyard to your hand."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Mycosynth Wellspring",
+   "tier": "T3",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this artifact enters or is put into a graveyard from the battlefield, you may search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Oath of Jace",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When Oath of Jace enters, draw three cards, then discard two cards.",
+    "At the beginning of your upkeep, scry X, where X is the number of planeswalkers you control."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Oberth-Class Starship",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this Spacecraft enters, search your library for a basic Plains card, reveal it, put it into your hand, then shuffle."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Thrakkus the Butcher",
+   "tier": "T3",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever Thrakkus attacks, double the power of each Dragon you control until end of turn."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Triumph of the Hordes",
+   "tier": "T3",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Until end of turn, creatures you control get +1/+1 and gain trample and infect. (Creatures with infect deal damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)"
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Trostani, Selesnya's Voice",
+   "tier": "T3",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever another creature you control enters, you gain life equal to that creature's toughness.",
+    "{1}{G}{W}, {T}: Populate. (Create a token that's a copy of a creature token you control.)"
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Urza's Ruinous Blast",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "(You may cast a legendary sorcery only if you control a legendary creature or planeswalker.)",
+    "Exile all nonland permanents that aren't legendary."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Vexing Drone",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this creature enters, tap target creature an opponent controls."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Vorinclex, Voice of Hunger",
+   "tier": "T3",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever an opponent taps a land for mana, that land doesn't untap during its controller's next untap step."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Wakening Sun's Avatar",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this creature enters, if you cast it from your hand, destroy all non-Dinosaur creatures."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Whir of Invention",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Search your library for an artifact card with mana value X or less, put it onto the battlefield, then shuffle."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Wild Mongrel",
+   "tier": "T3",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Discard a card: This creature gets +1/+1 and becomes the color of your choice until end of turn."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Zopandrel, Hunger Dominus",
+   "tier": "T3",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{G/P}{G/P}, Sacrifice two other creatures: Put an indestructible counter on Zopandrel. ({G/P} can be paid with either {G} or 2 life.)"
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Entreat the Angels",
+   "tier": "T4",
+   "band": "C",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [
+    "miracle"
+   ],
+   "gaps": [
+    "Create X 4/4 white Angel creature tokens with flying.",
+    "Miracle {X}{W}{W} (You may cast this card for its miracle cost when you draw it if it's the first card you drew this turn.)"
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Urza's Bauble",
+   "tier": "T4",
+   "band": "B",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{T}, Sacrifice this artifact: Look at a card at random in target player's hand.",
+    "You draw a card at the beginning of the next turn's upkeep."
+   ],
+   "forgeMissing": [
+    "api:Reveal(unmapped)"
+   ]
+  },
+  {
+   "name": "Coat of Arms",
+   "tier": "T4",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Each creature gets +1/+1 for each other creature on the battlefield that shares at least one creature type with it. (For example, if two Goblin Warriors and a Goblin Shaman are on the battlefield, each gets +2/+2.)"
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Elvish Promenade",
+   "tier": "T4",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Create a 1/1 green Elf Warrior creature token for each Elf you control."
+   ],
+   "forgeMissing": []
+  }
+ ],
+ "review": []
+}

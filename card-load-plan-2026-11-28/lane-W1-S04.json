@@ -1,0 +1,357 @@
+{
+ "schema": "library-load-lane@1",
+ "lane": "W1-S04",
+ "theme": "combat & equipment + tokens, counters, sacrifice",
+ "label": "Card load 2026-11-28, W1-S04: combat & equipment + tokens, counters, sacrifice",
+ "source": {
+  "handoff": "crankmagic-engine-card-load-handoff-2026-11-28.md",
+  "engine": "main fa7091a2",
+  "tiers": [
+   "T1",
+   "T2"
+  ]
+ },
+ "cards": [
+  {
+   "name": "Inalla, Archmage Ritualist",
+   "tier": "T1",
+   "band": "C",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [
+    "eminence"
+   ],
+   "gaps": [
+    "Eminence — Whenever another nontoken Wizard you control enters, if Inalla is in the command zone or on the battlefield, you may pay {1}.",
+    "If you do, create a token that's a copy of that Wizard.",
+    "The token gains haste.",
+    "Exile it at the beginning of the next end step.",
+    "Tap five untapped Wizards you control: Target player loses 7 life."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Twinflame",
+   "tier": "T1",
+   "band": "C",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [
+    "strive"
+   ],
+   "gaps": [
+    "Strive — This spell costs {2}{R} more to cast for each target beyond the first.",
+    "Choose any number of target creatures you control.",
+    "For each of them, create a token that's a copy of that creature, except it has haste.",
+    "Exile those tokens at the beginning of the next end step."
+   ],
+   "forgeMissing": [
+    "keyword:Strive(not declared)"
+   ]
+  },
+  {
+   "name": "Retrofitter Foundry",
+   "tier": "T1",
+   "band": "B",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{2}, {T}: Create a 1/1 colorless Servo artifact creature token.",
+    "{1}, {T}, Sacrifice a Servo: Create a 1/1 colorless Thopter artifact creature token with flying.",
+    "{T}, Sacrifice a Thopter: Create a 4/4 colorless Construct artifact creature token."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Stonybrook Banneret",
+   "tier": "T1",
+   "band": "B",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Merfolk spells and Wizard spells you cast cost {1} less to cast."
+   ],
+   "forgeMissing": [
+    "keyword:Landwalk(declared, no behavior)"
+   ]
+  },
+  {
+   "name": "Adeliz, the Cinder Wind",
+   "tier": "T1",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever you cast an instant or sorcery spell, Wizards you control get +1/+1 until end of turn."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Sage of Fables",
+   "tier": "T1",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Each other Wizard creature you control enters with an additional +1/+1 counter on it.",
+    "{2}, Remove a +1/+1 counter from a creature you control: Draw a card."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Combat Celebrant",
+   "tier": "T2",
+   "band": "B",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "If this creature hasn't been exerted this turn, you may exert it as it attacks.",
+    "When you do, untap all other creatures you control and after this phase, there is an additional combat phase. (An exerted creature won't untap during your next untap step.)"
+   ],
+   "forgeMissing": [
+    "static:OptionalAttackCost(no engine support yet)"
+   ]
+  },
+  {
+   "name": "Hexplate Wallbreaker",
+   "tier": "T2",
+   "band": "B",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "For Mirrodin! (When this Equipment enters, create a 2/2 red Rebel creature token, then attach this to it.)",
+    "Whenever equipped creature attacks, if it's the first combat phase of the turn, untap each attacking creature.",
+    "After this phase, there is an additional combat phase.",
+    "Equip {3}{R}"
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "World at War",
+   "tier": "T2",
+   "band": "B",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "After the second main phase this turn, there's an additional combat phase followed by an additional main phase.",
+    "At the beginning of that combat, untap all creatures that attacked this turn."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Assault Strobe",
+   "tier": "T2",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Target creature gains double strike until end of turn. (It deals both first-strike and regular combat damage.)"
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Deanna Troi, Psychic Counsel",
+   "tier": "T2",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Other creatures you control enter with an additional +1/+1 counter on them."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Dwynen, Gilt-Leaf Daen",
+   "tier": "T2",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever Dwynen attacks, you gain 1 life for each attacking Elf you control."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Elvish Clancaller",
+   "tier": "T2",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{4}{G}{G}, {T}: Search your library for a card named Elvish Clancaller, put it onto the battlefield, then shuffle."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Embercleave",
+   "tier": "T2",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "This spell costs {1} less to cast for each attacking creature you control.",
+    "When Embercleave enters, attach it to target creature you control."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "End-Raze Forerunners",
+   "tier": "T2",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this creature enters, other creatures you control get +2/+2 and gain vigilance and trample until end of turn."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Gathering Place",
+   "tier": "T2",
+   "band": "A",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Activate only if this land entered this turn or if you control a basic land."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Glimpse of Nature",
+   "tier": "T2",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever you cast a creature spell this turn, draw a card."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Hall of the Bandit Lord",
+   "tier": "T2",
+   "band": "A",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{T}, Pay 3 life: Add {C}.",
+    "If that mana is spent on a creature spell, it gains haste."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Heritage Druid",
+   "tier": "T2",
+   "band": "A",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Tap three untapped Elves you control: Add {G}{G}{G}."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Nettle Sentinel",
+   "tier": "T2",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever you cast a green spell, you may untap this creature."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Regal Force",
+   "tier": "T2",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this creature enters, draw a card for each green creature you control."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Sword of Fire and Ice",
+   "tier": "T2",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever equipped creature deals combat damage to a player, this Equipment deals 2 damage to any target and you draw a card."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Sword of Truth and Justice",
+   "tier": "T2",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever equipped creature deals combat damage to a player, put a +1/+1 counter on a creature you control, then proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)"
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Tenza, Godo's Maul",
+   "tier": "T2",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "As long as it's legendary, it gets an additional +2/+2.",
+    "As long as it's red, it has trample."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Unleash Fury",
+   "tier": "T2",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Double the power of target creature until end of turn."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Wirewood Channeler",
+   "tier": "T2",
+   "band": "A",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{T}: Add X mana of any one color, where X is the number of Elves on the battlefield."
+   ],
+   "forgeMissing": []
+  }
+ ],
+ "review": []
+}

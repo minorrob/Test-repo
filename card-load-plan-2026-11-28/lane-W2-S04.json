@@ -1,0 +1,369 @@
+{
+ "schema": "library-load-lane@1",
+ "lane": "W2-S04",
+ "theme": "planeswalkers & multi-face + graveyard & recursion",
+ "label": "Card load 2026-11-28, W2-S04: planeswalkers & multi-face + graveyard & recursion",
+ "source": {
+  "handoff": "crankmagic-engine-card-load-handoff-2026-11-28.md",
+  "engine": "main fa7091a2",
+  "tiers": [
+   "T3",
+   "T4"
+  ]
+ },
+ "cards": [
+  {
+   "name": "Chandra, Torch of Defiance",
+   "tier": "T3",
+   "band": "C",
+   "theme": "walkers",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "+1: Exile the top card of your library.",
+    "You may cast that card.",
+    "If you don't, Chandra deals 2 damage to each opponent.",
+    "+1: Add {R}{R}.",
+    "−3: Chandra deals 4 damage to target creature.",
+    "−7: You get an emblem with \"Whenever you cast a spell, this emblem deals 5 damage to any target.\""
+   ],
+   "forgeMissing": [
+    "option:Imprint(not built)"
+   ]
+  },
+  {
+   "name": "Dack Fayden",
+   "tier": "T3",
+   "band": "B",
+   "theme": "walkers",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "+1: Target player draws two cards, then discards two cards.",
+    "−2: Gain control of target artifact.",
+    "−6: You get an emblem with \"Whenever you cast a spell that targets one or more permanents, gain control of those permanents.\""
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Garruk, Cursed Huntsman",
+   "tier": "T3",
+   "band": "B",
+   "theme": "walkers",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "0: Create two 2/2 black and green Wolf creature tokens with \"When this token dies, put a loyalty counter on each Garruk you control.\"",
+    "−3: Destroy target creature.",
+    "Draw a card."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Karn Liberated",
+   "tier": "T3",
+   "band": "B",
+   "theme": "walkers",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "+4: Target player exiles a card from their hand.",
+    "−3: Exile target permanent.",
+    "−14: Restart the game, leaving in exile all non-Aura permanent cards exiled with Karn.",
+    "Then put those cards onto the battlefield under your control."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Nicol Bolas, Dragon-God",
+   "tier": "T3",
+   "band": "B",
+   "theme": "walkers",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Nicol Bolas has all loyalty abilities of all other planeswalkers on the battlefield.",
+    "+1: You draw a card.",
+    "Each opponent exiles a card from their hand or a permanent they control.",
+    "−8: Each opponent who doesn't control a legendary creature or planeswalker loses the game."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Saheeli, Sublime Artificer",
+   "tier": "T3",
+   "band": "B",
+   "theme": "walkers",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever you cast a noncreature spell, create a 1/1 colorless Servo artifact creature token.",
+    "−2: Target artifact you control becomes a copy of another target artifact or creature you control until end of turn, except it's an artifact in addition to its other types."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Tamiyo, Collector of Tales",
+   "tier": "T3",
+   "band": "B",
+   "theme": "walkers",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Spells and abilities your opponents control can't cause you to discard cards or sacrifice permanents.",
+    "+1: Choose a nonland card name, then reveal the top four cards of your library.",
+    "Put all cards with the chosen name from among them into your hand and the rest into your graveyard.",
+    "−3: Return target card from your graveyard to your hand."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Venser, the Sojourner",
+   "tier": "T3",
+   "band": "B",
+   "theme": "walkers",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "+2: Exile target permanent you own.",
+    "Return it to the battlefield under your control at the beginning of the next end step.",
+    "−1: Creatures can't be blocked this turn.",
+    "−8: You get an emblem with \"Whenever you cast a spell, exile target permanent.\""
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Basri's Lieutenant",
+   "tier": "T3",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever this creature or another creature you control dies, if it had a +1/+1 counter on it, create a 2/2 white Knight creature token with vigilance."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Beorn, Reluctant Host // Till and Tend",
+   "tier": "T3",
+   "band": "A",
+   "theme": "walkers",
+   "compiler": "structure",
+   "mechanics": [],
+   "gaps": [],
+   "forgeMissing": null
+  },
+  {
+   "name": "Chromatic Star",
+   "tier": "T3",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{1}, {T}, Sacrifice this artifact: Add one mana of any color.",
+    "When this artifact is put into a graveyard from the battlefield, draw a card."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Cruel Truths",
+   "tier": "T3",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Surveil 2, then draw two cards."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Deeproot Wayfinder",
+   "tier": "T3",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever this creature deals combat damage to a player or battle, surveil 1, then you may return a land card from your graveyard to the battlefield tapped. (To surveil 1, look at the top card of your library. You may put that card into your graveyard.)"
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Duskwatch Recruiter",
+   "tier": "T3",
+   "band": "A",
+   "theme": "walkers",
+   "compiler": "structure",
+   "mechanics": [],
+   "gaps": [],
+   "forgeMissing": null
+  },
+  {
+   "name": "Elspeth, Knight-Errant",
+   "tier": "T3",
+   "band": "A",
+   "theme": "walkers",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "+1: Target creature gets +3/+3 and gains flying until end of turn.",
+    "−8: You get an emblem with \"Artifacts, creatures, enchantments, and lands you control have indestructible.\""
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Halvar, God of Battle // Sword of the Realms",
+   "tier": "T3",
+   "band": "A",
+   "theme": "walkers",
+   "compiler": "structure",
+   "mechanics": [],
+   "gaps": [],
+   "forgeMissing": []
+  },
+  {
+   "name": "Nether Traitor",
+   "tier": "T3",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever another creature is put into your graveyard from the battlefield, you may pay {B}.",
+    "If you do, return this card from your graveyard to the battlefield."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Open the Vaults",
+   "tier": "T3",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Return all artifact and enchantment cards from all graveyards to the battlefield under their owners' control. (Auras with nothing to enchant remain in graveyards.)"
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Phyrexian Reclamation",
+   "tier": "T3",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{1}{B}, Pay 2 life: Return target creature card from your graveyard to your hand."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Putrid Imp",
+   "tier": "T3",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Discard a card: This creature gains flying until end of turn.",
+    "Threshold — As long as there are seven or more cards in your graveyard, this creature gets +1/+1 and can't block."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Vivien Reid",
+   "tier": "T4",
+   "band": "C",
+   "theme": "walkers",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "+1: Look at the top four cards of your library.",
+    "You may reveal a creature or land card from among them and put it into your hand.",
+    "Put the rest on the bottom of your library in a random order.",
+    "−3: Destroy target artifact, enchantment, or creature with flying.",
+    "−8: You get an emblem with \"Creatures you control get +2/+2 and have vigilance, trample, and indestructible.\""
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Forerunner of the Empire",
+   "tier": "T4",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this creature enters, you may search your library for a Dinosaur card, reveal it, then shuffle and put that card on top.",
+    "Whenever a Dinosaur you control enters, you may have this creature deal 1 damage to each creature."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Kinjalli's Caller",
+   "tier": "T4",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Dinosaur spells you cast cost {1} less to cast."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Knight of the Stampede",
+   "tier": "T4",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Dinosaur spells you cast cost {2} less to cast."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Kodama of the East Tree",
+   "tier": "T4",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever another permanent you control enters, if it wasn't put onto the battlefield with this ability, you may put a permanent card with equal or lesser mana value from your hand onto the battlefield."
+   ],
+   "forgeMissing": []
+  },
+  {
+   "name": "Oath of Ajani",
+   "tier": "T4",
+   "band": "A",
+   "theme": "walkers",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When Oath of Ajani enters, put a +1/+1 counter on each creature you control."
+   ],
+   "forgeMissing": null
+  },
+  {
+   "name": "Oath of Gideon",
+   "tier": "T4",
+   "band": "A",
+   "theme": "walkers",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When Oath of Gideon enters, create two 1/1 white Kor Ally creature tokens.",
+    "Each planeswalker you control enters with an additional loyalty counter on it."
+   ],
+   "forgeMissing": null
+  }
+ ],
+ "review": []
+}
