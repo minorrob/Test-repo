@@ -5,7 +5,7 @@
  "label": "Card load 2026-11-28, W1-S01: planeswalkers & multi-face + spells, draw, tutors",
  "source": {
   "handoff": "crankmagic-engine-card-load-handoff-2026-11-28.md",
-  "engine": "main fa7091a2",
+  "engine": "CrankHub/crankmagic main fa7091a2",
   "tiers": [
    "T1",
    "T2"
@@ -25,39 +25,6 @@
     "Untap it.",
     "It becomes a 0/0 Elemental creature with vigilance and haste that's still a land.",
     "−8: You get an emblem with \"Lands you control have indestructible.\" Search your library for any number of Forest cards, put them onto the battlefield tapped, then shuffle."
-   ],
-   "forgeMissing": []
-  },
-  {
-   "name": "Ral, Monsoon Mage // Ral, Leyline Prodigy",
-   "tier": "T1",
-   "band": "C",
-   "theme": "walkers",
-   "compiler": "structure",
-   "mechanics": [
-    "flip a coin"
-   ],
-   "gaps": [],
-   "forgeMissing": [
-    "api:FlipCoin(unmapped)",
-    "option:MayPlay(not built)",
-    "option:RememberChanged(not built)",
-    "option:RememberObjects(not built)"
-   ]
-  },
-  {
-   "name": "Baral, Chief of Compliance",
-   "tier": "T1",
-   "band": "B",
-   "theme": "spells",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "Whenever a spell or ability you control counters a spell, you may draw a card.",
-    "If you do, discard a card."
-   ],
-   "forgeMissing": [
-    "trigger:Countered(unmapped)"
    ]
   },
   {
@@ -71,8 +38,18 @@
     "+1: Create a 3/3 green Beast creature token.",
     "−3: Draw cards equal to the greatest power among creatures you control.",
     "−6: Create a 6/6 green Wurm creature token for each land you control."
+   ]
+  },
+  {
+   "name": "Ral, Monsoon Mage // Ral, Leyline Prodigy",
+   "tier": "T1",
+   "band": "B",
+   "theme": "walkers",
+   "compiler": "structure",
+   "mechanics": [
+    "flip a coin"
    ],
-   "forgeMissing": []
+   "gaps": []
   },
   {
    "name": "Azami, Lady of Scrolls",
@@ -83,8 +60,19 @@
    "mechanics": [],
    "gaps": [
     "Tap an untapped Wizard you control: Draw a card."
-   ],
-   "forgeMissing": null
+   ]
+  },
+  {
+   "name": "Baral, Chief of Compliance",
+   "tier": "T1",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever a spell or ability you control counters a spell, you may draw a card.",
+    "If you do, discard a card."
+   ]
   },
   {
    "name": "Bonus Round",
@@ -95,8 +83,25 @@
    "mechanics": [],
    "gaps": [
     "Until end of turn, whenever a player casts an instant or sorcery spell, that player copies it and may choose new targets for the copy."
-   ],
-   "forgeMissing": []
+   ]
+  },
+  {
+   "name": "Docent of Perfection",
+   "tier": "T1",
+   "band": "A",
+   "theme": "walkers",
+   "compiler": "structure",
+   "mechanics": [],
+   "gaps": []
+  },
+  {
+   "name": "Expansion // Explosion",
+   "tier": "T1",
+   "band": "A",
+   "theme": "walkers",
+   "compiler": "structure",
+   "mechanics": [],
+   "gaps": []
   },
   {
    "name": "Galecaster Colossus",
@@ -107,8 +112,7 @@
    "mechanics": [],
    "gaps": [
     "Tap an untapped Wizard you control: Return target nonland permanent you don't control to its owner's hand."
-   ],
-   "forgeMissing": null
+   ]
   },
   {
    "name": "Mana Echoes",
@@ -119,8 +123,41 @@
    "mechanics": [],
    "gaps": [
     "Whenever a creature enters, you may add an amount of {C} equal to the number of creatures you control that share a creature type with it."
-   ],
-   "forgeMissing": null
+   ]
+  },
+  {
+   "name": "Merchant Scroll",
+   "tier": "T1",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Search your library for a blue instant card, reveal that card, put it into your hand, then shuffle."
+   ]
+  },
+  {
+   "name": "Naban, Dean of Iteration",
+   "tier": "T1",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "If a Wizard you control entering causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time."
+   ]
+  },
+  {
+   "name": "Sea Gate Oracle",
+   "tier": "T1",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this creature enters, look at the top two cards of your library.",
+    "Put one of them into your hand and the other on the bottom of your library."
+   ]
   },
   {
    "name": "Jace, the Mind Sculptor",
@@ -135,8 +172,7 @@
     "0: Draw three cards, then put two cards from your hand on top of your library in any order.",
     "−1: Return target creature to its owner's hand.",
     "−12: Exile all cards from target player's library, then that player shuffles their hand into their library."
-   ],
-   "forgeMissing": null
+   ]
   },
   {
    "name": "Fleeting Reflection",
@@ -149,8 +185,7 @@
     "Target creature you control gains hexproof until end of turn.",
     "Untap that creature.",
     "Until end of turn, it becomes a copy of up to one other target creature."
-   ],
-   "forgeMissing": null
+   ]
   },
   {
    "name": "Joraga Treespeaker",
@@ -161,8 +196,7 @@
    "mechanics": [
     "level up"
    ],
-   "gaps": [],
-   "forgeMissing": null
+   "gaps": []
   },
   {
    "name": "Staff of Domination",
@@ -175,8 +209,7 @@
     "{2}, {T}: You gain 1 life.",
     "{4}, {T}: Tap target creature.",
     "{5}, {T}: Draw a card."
-   ],
-   "forgeMissing": []
+   ]
   },
   {
    "name": "Ugin, the Spirit Dragon",
@@ -189,58 +222,36 @@
     "+2: Ugin deals 3 damage to any target.",
     "−X: Exile each permanent with mana value X or less that's one or more colors.",
     "−10: You gain 7 life, draw seven cards, then put up to seven permanent cards from your hand onto the battlefield."
-   ],
-   "forgeMissing": []
+   ]
   },
   {
-   "name": "Juniper Order Ranger",
+   "name": "Leader's Talent",
    "tier": "T2",
    "band": "A",
-   "theme": "tokens",
+   "theme": "walkers",
+   "compiler": "structure",
+   "mechanics": [],
+   "gaps": []
+  },
+  {
+   "name": "Two-Handed Axe",
+   "tier": "T2",
+   "band": "A",
+   "theme": "walkers",
+   "compiler": "structure",
+   "mechanics": [],
+   "gaps": []
+  },
+  {
+   "name": "Unleash Fury",
+   "tier": "T2",
+   "band": "A",
+   "theme": "spells",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "Whenever another creature you control enters, put a +1/+1 counter on that creature and a +1/+1 counter on this creature."
-   ],
-   "forgeMissing": null
-  },
-  {
-   "name": "Leaf-Crowned Visionary",
-   "tier": "T2",
-   "band": "A",
-   "theme": "tokens",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "Whenever you cast an Elf spell, you may pay {G}.",
-    "If you do, draw a card."
-   ],
-   "forgeMissing": []
-  },
-  {
-   "name": "Pet Avengers",
-   "tier": "T2",
-   "band": "A",
-   "theme": "tokens",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "Power-up — {6}{G}: Put a +1/+1 counter on this creature and create a 3/2 white Hero creature token with vigilance. (Activate each power-up ability only once. Reduce the cost by its mana cost if it entered this turn.)"
-   ],
-   "forgeMissing": null
-  },
-  {
-   "name": "Rith, Liberated Primeval",
-   "tier": "T2",
-   "band": "A",
-   "theme": "tokens",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "Other Dragons you control have ward {2}.",
-    "At the beginning of your end step, if a creature or planeswalker an opponent controlled was dealt excess damage this turn, create a 4/4 red Dragon creature token with flying."
-   ],
-   "forgeMissing": null
+    "Double the power of target creature until end of turn."
+   ]
   },
   {
    "name": "Wedding Announcement // Wedding Festivity",
@@ -249,20 +260,8 @@
    "theme": "walkers",
    "compiler": "structure",
    "mechanics": [],
-   "gaps": [],
-   "forgeMissing": null
+   "gaps": []
   }
  ],
- "review": [
-  {
-   "name": "Canopy Tactician",
-   "tier": "T2",
-   "theme": "review"
-  },
-  {
-   "name": "Hard-Hitting Question",
-   "tier": "T2",
-   "theme": "review"
-  }
- ]
+ "review": []
 }

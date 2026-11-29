@@ -1,11 +1,11 @@
 {
  "schema": "library-load-lane@1",
  "lane": "W2-S05",
- "theme": "planeswalkers & multi-face + graveyard & recursion",
- "label": "Card load 2026-11-28, W2-S05: planeswalkers & multi-face + graveyard & recursion",
+ "theme": "stack, copies, counters, control + lands & mana",
+ "label": "Card load 2026-11-28, W2-S05: stack, copies, counters, control + lands & mana",
  "source": {
   "handoff": "crankmagic-engine-card-load-handoff-2026-11-28.md",
-  "engine": "main fa7091a2",
+  "engine": "CrankHub/crankmagic main fa7091a2",
   "tiers": [
    "T3",
    "T4"
@@ -13,170 +13,117 @@
  },
  "cards": [
   {
-   "name": "Jace, Wielder of Mysteries",
+   "name": "Confusticate and Bebother",
    "tier": "T3",
-   "band": "C",
-   "theme": "walkers",
+   "band": "B",
+   "theme": "stack",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "+1: Target player mills two cards.",
-    "Draw a card.",
-    "−8: Draw seven cards.",
-    "Then if your library has no cards in it, you win the game."
-   ],
-   "forgeMissing": [
-    "replacement:Draw(no engine support yet)",
-    "option:PresentZone(not built)"
+    "Choose one —",
+    "• Counter target spell unless its controller pays {4}.",
+    "• Draw two cards, then discard a card."
    ]
   },
   {
-   "name": "Wrenn and Seven",
-   "tier": "T3",
-   "band": "C",
-   "theme": "walkers",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "+1: Reveal the top four cards of your library.",
-    "Put all land cards revealed this way into your hand and the rest into your graveyard.",
-    "0: Put any number of land cards from your hand onto the battlefield tapped.",
-    "−3: Create a green Treefolk creature token with reach and \"This token's power and toughness are each equal to the number of lands you control.\"",
-    "−8: Return all permanent cards from your graveyard to your hand.",
-    "You get an emblem with \"You have no maximum hand size.\""
-   ],
-   "forgeMissing": []
-  },
-  {
-   "name": "Daretti, Scrap Savant",
+   "name": "Grand Architect",
    "tier": "T3",
    "band": "B",
-   "theme": "walkers",
+   "theme": "mana",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "+2: Discard up to two cards, then draw that many cards.",
-    "−2: Sacrifice an artifact.",
-    "If you do, return target artifact card from your graveyard to the battlefield.",
-    "−10: You get an emblem with \"Whenever an artifact is put into your graveyard from the battlefield, return that card to the battlefield at the beginning of the next end step.\""
-   ],
-   "forgeMissing": [
-    "option:RememberObjects(not built)"
+    "{U}: Target artifact creature becomes blue until end of turn.",
+    "Tap an untapped blue creature you control: Add {C}{C}.",
+    "Spend this mana only to cast artifact spells or activate abilities of artifacts."
    ]
   },
   {
-   "name": "Kaya the Inexorable",
+   "name": "Kinnan, Bonder Prodigy",
    "tier": "T3",
    "band": "B",
-   "theme": "walkers",
+   "theme": "mana",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "+1: Put a ghostform counter on up to one target nontoken creature.",
-    "It gains \"When this creature dies or is put into exile, return it to its owner's hand and create a 1/1 white Spirit creature token with flying.\"",
-    "−3: Exile target nonland permanent.",
-    "−7: You get an emblem with \"At the beginning of your upkeep, you may cast a legendary spell from your hand, from your graveyard, or from among cards you own in exile without paying its mana cost.\""
-   ],
-   "forgeMissing": null
+    "Whenever you tap a nonland permanent for mana, add one mana of any type that permanent produced.",
+    "{5}{G}{U}: Look at the top five cards of your library.",
+    "You may put a non-Human creature card from among them onto the battlefield.",
+    "Put the rest on the bottom of your library in a random order."
+   ]
   },
   {
-   "name": "Sorin, Lord of Innistrad",
+   "name": "Staff of Compleation",
    "tier": "T3",
    "band": "B",
-   "theme": "walkers",
+   "theme": "mana",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "+1: Create a 1/1 black Vampire creature token with lifelink.",
-    "−6: Destroy up to three target creatures and/or other planeswalkers.",
-    "Return each card put into a graveyard this way to the battlefield under your control."
-   ],
-   "forgeMissing": null
+    "{T}, Pay 1 life: Destroy target permanent you own.",
+    "{T}, Pay 3 life: Proliferate.",
+    "{T}, Pay 4 life: Draw a card."
+   ]
   },
   {
-   "name": "Teferi, Master of Time",
+   "name": "Wanderwine Prophets",
    "tier": "T3",
    "band": "B",
-   "theme": "walkers",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "You may activate loyalty abilities of Teferi on any player's turn any time you could cast an instant.",
-    "+1: Draw a card, then discard a card.",
-    "−3: Target creature you don't control phases out. (Treat it and anything attached to it as though they don't exist until its controller's next turn.)",
-    "−10: Take two extra turns after this one."
-   ],
-   "forgeMissing": []
-  },
-  {
-   "name": "Exhume",
-   "tier": "T3",
-   "band": "A",
    "theme": "graveyard",
    "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "Each player puts a creature card from their graveyard onto the battlefield."
+   "mechanics": [
+    "extra turn"
    ],
-   "forgeMissing": null
+   "gaps": [
+    "Champion a Merfolk (When this enters, sacrifice it unless you exile another Merfolk you control. When this leaves the battlefield, that card returns to the battlefield.)",
+    "Whenever this creature deals combat damage to a player, you may sacrifice a Merfolk.",
+    "If you do, take an extra turn after this one."
+   ]
   },
   {
-   "name": "Federation Resupply",
+   "name": "We Say Thee Nay!",
    "tier": "T3",
-   "band": "A",
-   "theme": "graveyard",
+   "band": "B",
+   "theme": "stack",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "Search your library for an Aura, Equipment, or Spacecraft card, reveal it, put it into your hand, then shuffle.",
-    "Beam me up {3}{W} (You may cast this card from your graveyard for {3}{W} if you also return a creature you control to its owner's hand. Then exile this spell.)"
-   ],
-   "forgeMissing": null
+    "Teamwork 2 (As an additional cost to cast this spell, you may tap any number of creatures you control with total power 2 or more.)",
+    "Counter that spell unless its controller pays {4} instead if this spell was cast using teamwork."
+   ]
   },
   {
-   "name": "Gaea's Blessing",
+   "name": "Blighted Woodland",
    "tier": "T3",
    "band": "A",
-   "theme": "graveyard",
+   "theme": "mana",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "Target player shuffles up to three target cards from their graveyard into their library.",
-    "When this card is put into your graveyard from your library, shuffle your graveyard into your library."
-   ],
-   "forgeMissing": null
+    "{3}{G}, {T}, Sacrifice this land: Search your library for up to two basic land cards, put them onto the battlefield tapped, then shuffle."
+   ]
   },
   {
-   "name": "Golgari Findbroker",
+   "name": "Hydraulic Helper",
    "tier": "T3",
    "band": "A",
-   "theme": "graveyard",
+   "theme": "mana",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "When this creature enters, return target permanent card from your graveyard to your hand."
-   ],
-   "forgeMissing": null
+    "This mana can't be spent to cast a nonartifact spell."
+   ]
   },
   {
-   "name": "Legion's Landing // Adanto, the First Fort",
+   "name": "Pili-Pala",
    "tier": "T3",
    "band": "A",
-   "theme": "walkers",
-   "compiler": "structure",
+   "theme": "mana",
+   "compiler": "unknown",
    "mechanics": [],
-   "gaps": [],
-   "forgeMissing": null
-  },
-  {
-   "name": "Monster Manual // Zoological Study",
-   "tier": "T3",
-   "band": "A",
-   "theme": "walkers",
-   "compiler": "structure",
-   "mechanics": [],
-   "gaps": [],
-   "forgeMissing": []
+   "gaps": [
+    "{2}, {Q}: Add one mana of any color. ({Q} is the untap symbol.)"
+   ]
   },
   {
    "name": "Ragamuffin Raptor",
@@ -187,8 +134,7 @@
    "mechanics": [],
    "gaps": [
     "When this creature enters, return up to one target creature or Food card from your graveyard to your hand."
-   ],
-   "forgeMissing": null
+   ]
   },
   {
    "name": "Roar of Reclamation",
@@ -199,8 +145,18 @@
    "mechanics": [],
    "gaps": [
     "Each player returns all artifact cards from their graveyard to the battlefield."
-   ],
-   "forgeMissing": null
+   ]
+  },
+  {
+   "name": "Saurian Explorer",
+   "tier": "T3",
+   "band": "A",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "{6}: Create a tapped Planet land token named New Planet with \"{T}: Add one mana of any color.\" Activate only as a sorcery."
+   ]
   },
   {
    "name": "Spine of Ish Sah",
@@ -212,8 +168,7 @@
    "gaps": [
     "When this artifact enters, destroy target permanent.",
     "When this artifact is put into a graveyard from the battlefield, return it to its owner's hand."
-   ],
-   "forgeMissing": []
+   ]
   },
   {
    "name": "Temporal Conqueror",
@@ -225,121 +180,136 @@
    "gaps": [
     "Then return a land card from your graveyard to your hand.",
     "If you can't, create a Treasure token. (To mill three cards, put the top three cards of your library into your graveyard.)"
-   ],
-   "forgeMissing": null
-  },
-  {
-   "name": "The Binding of the Titans",
-   "tier": "T3",
-   "band": "A",
-   "theme": "walkers",
-   "compiler": "structure",
-   "mechanics": [],
-   "gaps": [],
-   "forgeMissing": null
-  },
-  {
-   "name": "The Birth of Meletis",
-   "tier": "T3",
-   "band": "A",
-   "theme": "walkers",
-   "compiler": "structure",
-   "mechanics": [],
-   "gaps": [],
-   "forgeMissing": null
-  },
-  {
-   "name": "Gideon Blackblade",
-   "tier": "T4",
-   "band": "B",
-   "theme": "walkers",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "During your turn, Gideon Blackblade is a 4/4 Human Soldier creature with indestructible that's still a planeswalker.",
-    "Prevent all damage that would be dealt to Gideon Blackblade during your turn.",
-    "+1: Up to one other target creature you control gains your choice of vigilance, lifelink, or indestructible until end of turn.",
-    "−6: Exile target nonland permanent."
-   ],
-   "forgeMissing": null
-  },
-  {
-   "name": "Primal Amulet // Primal Wellspring",
-   "tier": "T4",
-   "band": "B",
-   "theme": "walkers",
-   "compiler": "structure",
-   "mechanics": [],
-   "gaps": [],
-   "forgeMissing": [
-    "count:RememberedSize(not built)"
    ]
   },
   {
-   "name": "Vivien, Monsters' Advocate",
+   "name": "Zada, Hedron Grinder",
+   "tier": "T3",
+   "band": "A",
+   "theme": "stack",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever you cast an instant or sorcery spell that targets only Zada, copy that spell for each other creature you control that the spell could target.",
+    "Each copy targets a different one of those creatures."
+   ]
+  },
+  {
+   "name": "Expropriate",
+   "tier": "T4",
+   "band": "C",
+   "theme": "stack",
+   "compiler": "unknown",
+   "mechanics": [
+    "extra turn",
+    "vote"
+   ],
+   "gaps": [
+    "Council's dilemma — Starting with you, each player votes for time or money.",
+    "For each time vote, take an extra turn after this one.",
+    "For each money vote, choose a permanent owned by the voter and gain control of it."
+   ]
+  },
+  {
+   "name": "Blast Zone",
    "tier": "T4",
    "band": "B",
-   "theme": "walkers",
+   "theme": "mana",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "+1: Create a 3/3 green Beast creature token.",
-    "Put your choice of a reach counter, a vigilance counter, or a trample counter on it.",
-    "−2: When you next cast a creature spell this turn, search your library for a creature card with lesser mana value, put it onto the battlefield, then shuffle."
-   ],
-   "forgeMissing": null
+    "This land enters with a charge counter on it.",
+    "{X}{X}, {T}: Put X charge counters on this land.",
+    "{3}, {T}, Sacrifice this land: Destroy each nonland permanent with mana value equal to the number of charge counters on this land."
+   ]
   },
   {
-   "name": "Otepec Huntmaster",
+   "name": "Necromancy",
    "tier": "T4",
-   "band": "A",
-   "theme": "spells",
+   "band": "B",
+   "theme": "stack",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "Dinosaur spells you cast cost {1} less to cast.",
-    "{T}: Target Dinosaur gains haste until end of turn."
-   ],
-   "forgeMissing": []
+    "You may cast this spell as though it had flash.",
+    "If you cast it any time a sorcery couldn't have been cast, the controller of the permanent it becomes sacrifices it at the beginning of the next cleanup step.",
+    "When this enchantment enters, if it's on the battlefield, it becomes an Aura with \"enchant creature put onto the battlefield with Necromancy.\" Put target creature card from a graveyard onto the battlefield under your control and attach this enchantment to it.",
+    "When this enchantment leaves the battlefield, that creature's controller sacrifices it."
+   ]
   },
   {
-   "name": "Sakura-Tribe Scout",
+   "name": "Pyromancer's Goggles",
    "tier": "T4",
    "band": "A",
-   "theme": "spells",
+   "theme": "stack",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "{T}: You may put a land card from your hand onto the battlefield."
-   ],
-   "forgeMissing": []
+    "When that mana is spent to cast a red instant or sorcery spell, copy that spell and you may choose new targets for the copy."
+   ]
   },
   {
-   "name": "Skyshroud Ranger",
+   "name": "Ranger-Captain of Eos",
    "tier": "T4",
    "band": "A",
-   "theme": "spells",
+   "theme": "stack",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "{T}: You may put a land card from your hand onto the battlefield.",
-    "Activate only as a sorcery."
-   ],
-   "forgeMissing": null
+    "When this creature enters, you may search your library for a creature card with mana value 1 or less, reveal it, put it into your hand, then shuffle.",
+    "Sacrifice this creature: Your opponents can't cast noncreature spells this turn."
+   ]
   },
   {
-   "name": "Tatyova, Steward of Tides",
+   "name": "Roil Elemental",
    "tier": "T4",
    "band": "A",
-   "theme": "spells",
+   "theme": "stack",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "Whenever a land you control enters, if you control seven or more lands, up to one target land you control becomes a 3/3 Elemental creature with haste.",
-    "It's still a land."
-   ],
-   "forgeMissing": null
+    "Landfall — Whenever a land you control enters, you may gain control of target creature for as long as you control this creature."
+   ]
+  },
+  {
+   "name": "Summer Bloom",
+   "tier": "T4",
+   "band": "A",
+   "theme": "mana",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "You may play up to three additional lands this turn."
+   ]
+  },
+  {
+   "name": "Swarm Intelligence",
+   "tier": "T4",
+   "band": "A",
+   "theme": "stack",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever you cast an instant or sorcery spell, you may copy that spell.",
+    "You may choose new targets for the copy."
+   ]
   }
  ],
- "review": []
+ "review": [
+  {
+   "name": "Mugato",
+   "tier": "T3",
+   "theme": "review"
+  },
+  {
+   "name": "Topiary Panther",
+   "tier": "T3",
+   "theme": "review"
+  },
+  {
+   "name": "Muddle the Mixture",
+   "tier": "T4",
+   "theme": "review"
+  }
+ ]
 }

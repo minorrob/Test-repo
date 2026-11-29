@@ -5,76 +5,13 @@
  "label": "Card load 2026-11-28, W2-S07: graveyard & recursion + combat & equipment",
  "source": {
   "handoff": "crankmagic-engine-card-load-handoff-2026-11-28.md",
-  "engine": "main fa7091a2",
+  "engine": "CrankHub/crankmagic main fa7091a2",
   "tiers": [
    "T3",
    "T4"
   ]
  },
  "cards": [
-  {
-   "name": "Mikaeus, the Unhallowed",
-   "tier": "T3",
-   "band": "C",
-   "theme": "graveyard",
-   "compiler": "unknown",
-   "mechanics": [
-    "intimidate"
-   ],
-   "gaps": [
-    "Intimidate (This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)",
-    "Whenever a Human deals damage to you, destroy it.",
-    "Other non-Human creatures you control get +1/+1 and have undying. (When a creature with undying dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)"
-   ],
-   "forgeMissing": [
-    "keyword:Intimidate(not declared)"
-   ]
-  },
-  {
-   "name": "Nim Deathmantle",
-   "tier": "T3",
-   "band": "C",
-   "theme": "graveyard",
-   "compiler": "unknown",
-   "mechanics": [
-    "intimidate"
-   ],
-   "gaps": [
-    "Equipped creature gets +2/+2, has intimidate, and is a black Zombie. (A creature with intimidate can't be blocked except by artifact creatures and/or creatures that share a color with it.)",
-    "Whenever a nontoken creature is put into your graveyard from the battlefield, you may pay {4}.",
-    "If you do, return that card to the battlefield and attach this Equipment to it."
-   ],
-   "forgeMissing": null
-  },
-  {
-   "name": "Damage Control Crew",
-   "tier": "T3",
-   "band": "B",
-   "theme": "graveyard",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "When this creature enters",
-    "choose one —",
-    "• Repair — Return target card with mana value 4 or greater from your graveyard to your hand.",
-    "• Impound — Exile target artifact or enchantment."
-   ],
-   "forgeMissing": null
-  },
-  {
-   "name": "Epic Experiment",
-   "tier": "T3",
-   "band": "B",
-   "theme": "graveyard",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "Exile the top X cards of your library.",
-    "You may cast instant and sorcery spells with mana value X or less from among them without paying their mana costs.",
-    "Then put all cards exiled this way that weren't cast into your graveyard."
-   ],
-   "forgeMissing": null
-  },
   {
    "name": "Forge Anew",
    "tier": "T3",
@@ -86,9 +23,6 @@
     "When this enchantment enters, return target Equipment card from your graveyard to the battlefield.",
     "During your turn, you may activate equip abilities any time you could cast an instant.",
     "You may pay {0} rather than pay the equip cost of the first equip ability you activate during each of your turns."
-   ],
-   "forgeMissing": [
-    "count:ThisTurnActivated(not built)"
    ]
   },
   {
@@ -101,8 +35,7 @@
    "gaps": [
     "This spell costs {1} less to cast for each creature card in your graveyard.",
     "Once during each of your turns, you may cast a creature spell from your graveyard."
-   ],
-   "forgeMissing": null
+   ]
   },
   {
    "name": "Puppet Crafting",
@@ -115,8 +48,7 @@
     "Enchant artifact or non-Aura enchantment",
     "Enchanted permanent is a Construct creature with base power and toughness 5/5 in addition to its other types.",
     "{4}{G}: Return this card from your graveyard to your hand."
-   ],
-   "forgeMissing": null
+   ]
   },
   {
    "name": "Underrealm Lich",
@@ -129,95 +61,53 @@
     "If you would draw a card, instead look at the top three cards of your library, then put one into your hand and the rest into your graveyard.",
     "Pay 4 life: This creature gains indestructible until end of turn.",
     "Tap it."
-   ],
-   "forgeMissing": [
-    "replacement:Draw(no engine support yet)"
    ]
   },
   {
-   "name": "Crested Sunmare",
+   "name": "Exhume",
    "tier": "T3",
    "band": "A",
-   "theme": "tokens",
+   "theme": "graveyard",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "Other Horses you control have indestructible.",
-    "At the beginning of each end step, if you gained life this turn, create a 5/5 white Horse creature token."
-   ],
-   "forgeMissing": []
+    "Each player puts a creature card from their graveyard onto the battlefield."
+   ]
   },
   {
-   "name": "Deploy to the Front",
+   "name": "Federation Resupply",
    "tier": "T3",
    "band": "A",
-   "theme": "tokens",
+   "theme": "graveyard",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "Create X 1/1 white Soldier creature tokens, where X is the number of creatures on the battlefield."
-   ],
-   "forgeMissing": null
+    "Search your library for an Aura, Equipment, or Spacecraft card, reveal it, put it into your hand, then shuffle.",
+    "Beam me up {3}{W} (You may cast this card from your graveyard for {3}{W} if you also return a creature you control to its owner's hand. Then exile this spell.)"
+   ]
   },
   {
-   "name": "Emmara, Soul of the Accord",
+   "name": "Gaea's Blessing",
    "tier": "T3",
    "band": "A",
-   "theme": "tokens",
+   "theme": "graveyard",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "Whenever Emmara becomes tapped, create a 1/1 white Soldier creature token with lifelink."
-   ],
-   "forgeMissing": null
+    "Target player shuffles up to three target cards from their graveyard into their library.",
+    "When this card is put into your graveyard from your library, shuffle your graveyard into your library."
+   ]
   },
   {
-   "name": "Finale of Glory",
+   "name": "Golgari Findbroker",
    "tier": "T3",
    "band": "A",
-   "theme": "tokens",
+   "theme": "graveyard",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "If X is 10 or more, also create X 4/4 white Angel creature tokens with flying and vigilance."
-   ],
-   "forgeMissing": []
-  },
-  {
-   "name": "Maul of the Skyclaves",
-   "tier": "T3",
-   "band": "A",
-   "theme": "combat",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "Equip {2}{W}{W}"
-   ],
-   "forgeMissing": null
-  },
-  {
-   "name": "Pathbreaker Ibex",
-   "tier": "T3",
-   "band": "A",
-   "theme": "combat",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "Whenever this creature attacks, creatures you control gain trample and get +X/+X until end of turn, where X is the greatest power among creatures you control."
-   ],
-   "forgeMissing": null
-  },
-  {
-   "name": "Raging Swordtooth",
-   "tier": "T3",
-   "band": "A",
-   "theme": "combat",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "When this creature enters, it deals 1 damage to each other creature."
-   ],
-   "forgeMissing": []
+    "When this creature enters, return target permanent card from your graveyard to your hand."
+   ]
   },
   {
    "name": "Regisaur Alpha",
@@ -229,107 +119,130 @@
    "gaps": [
     "Other Dinosaurs you control have haste.",
     "When this creature enters, create a 3/3 green Dinosaur creature token with trample."
-   ],
-   "forgeMissing": []
+   ]
   },
   {
-   "name": "Skirge Familiar",
+   "name": "Shifting Ceratops",
    "tier": "T3",
-   "band": "A",
-   "theme": "mana",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "Discard a card: Add {B}."
-   ],
-   "forgeMissing": []
-  },
-  {
-   "name": "Urban Evolution",
-   "tier": "T3",
-   "band": "A",
-   "theme": "mana",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "You may play an additional land this turn."
-   ],
-   "forgeMissing": []
-  },
-  {
-   "name": "Wirewood Lodge",
-   "tier": "T3",
-   "band": "A",
-   "theme": "mana",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "{G}, {T}: Untap target Elf."
-   ],
-   "forgeMissing": []
-  },
-  {
-   "name": "Wooded Bastion",
-   "tier": "T3",
-   "band": "A",
-   "theme": "mana",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "{G/W}, {T}: Add {G}{G}, {G}{W}, or {W}{W}."
-   ],
-   "forgeMissing": []
-  },
-  {
-   "name": "Battle Cry Goblin",
-   "tier": "T4",
    "band": "A",
    "theme": "combat",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "{1}{R}: Goblins you control get +1/+0 and gain haste until end of turn.",
-    "Pack tactics — Whenever this creature attacks, if you attacked with creatures with total power 6 or greater this combat, create a 1/1 red Goblin creature token that's tapped and attacking."
-   ],
-   "forgeMissing": null
+    "{G}: This creature gains your choice of reach, trample, or haste until end of turn."
+   ]
   },
   {
-   "name": "Breath of Fury",
-   "tier": "T4",
+   "name": "Spore Frog",
+   "tier": "T3",
    "band": "A",
    "theme": "combat",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "When enchanted creature deals combat damage to a player, sacrifice it and attach this Aura to a creature you control.",
-    "If you do, untap all creatures you control and after this phase, there is an additional combat phase."
-   ],
-   "forgeMissing": null
+    "Sacrifice this creature: Prevent all combat damage that would be dealt this turn."
+   ]
   },
   {
-   "name": "Elvish Champion",
-   "tier": "T4",
+   "name": "Sting, Bilbo's Sword",
+   "tier": "T3",
    "band": "A",
    "theme": "combat",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "Other Elf creatures get +1/+1 and have forestwalk. (They can't be blocked as long as defending player controls a Forest.)"
-   ],
-   "forgeMissing": []
+    "When Sting enters, put a hone counter on Sting for each creature target opponent controls.",
+    "Attach Sting to up to one target creature you control. (Each hone counter on an Equipment grants +1/+0 to equipped creature.)"
+   ]
   },
   {
-   "name": "Forth Eorlingas!",
-   "tier": "T4",
+   "name": "Sylvan Reclamation",
+   "tier": "T3",
    "band": "A",
-   "theme": "combat",
+   "theme": "spells",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "Create X 2/2 red Human Knight creature tokens with trample and haste.",
-    "Whenever one or more creatures you control deal combat damage to one or more players this turn, you become the monarch."
+    "Exile up to two target artifacts and/or enchantments."
+   ]
+  },
+  {
+   "name": "Temple Altisaur",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "If a source would deal damage to another Dinosaur you control, prevent all but 1 of that damage."
+   ]
+  },
+  {
+   "name": "The Scarlet Witch",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Instant and sorcery spells you cast with mana value 4 or greater cost {X} less to cast, where X is The Scarlet Witch's power."
+   ]
+  },
+  {
+   "name": "Throne of the God-Pharaoh",
+   "tier": "T3",
+   "band": "A",
+   "theme": "spells",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "At the beginning of your end step, each opponent loses life equal to the number of tapped creatures you control."
+   ]
+  },
+  {
+   "name": "Lion Sash",
+   "tier": "T4",
+   "band": "C",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [
+    "reconfigure"
    ],
-   "forgeMissing": []
+   "gaps": [
+    "{W}: Exile target card from a graveyard.",
+    "If it was a permanent card, put a +1/+1 counter on this permanent.",
+    "Equipped creature gets +1/+1 for each +1/+1 counter on this Equipment.",
+    "Reconfigure {2} ({2}: Attach to target creature you control; or unattach from a creature. Reconfigure only as a sorcery. While attached, this isn't a creature.)"
+   ]
+  },
+  {
+   "name": "Sheoldred, Whispering One",
+   "tier": "T4",
+   "band": "C",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [
+    "swampwalk"
+   ],
+   "gaps": [
+    "Swampwalk (This creature can't be blocked as long as defending player controls a Swamp.)",
+    "At the beginning of your upkeep, return target creature card from your graveyard to the battlefield.",
+    "At the beginning of each opponent's upkeep, that player sacrifices a creature of their choice."
+   ]
+  },
+  {
+   "name": "Dance of the Dead",
+   "tier": "T4",
+   "band": "B",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this Aura enters, if it's on the battlefield, it loses \"enchant creature card in a graveyard\" and gains \"enchant creature put onto the battlefield with this Aura.\" Put enchanted creature card onto the battlefield tapped under your control and attach this Aura to it.",
+    "Enchanted creature gets +1/+1 and doesn't untap during its controller's untap step.",
+    "At the beginning of the upkeep of enchanted creature's controller, that player may pay {1}{B}.",
+    "If the player does, untap that creature."
+   ]
   },
   {
    "name": "Goblin King",
@@ -340,8 +253,7 @@
    "mechanics": [],
    "gaps": [
     "Other Goblins get +1/+1 and have mountainwalk."
-   ],
-   "forgeMissing": []
+   ]
   },
   {
    "name": "Heat Shimmer",
@@ -352,8 +264,7 @@
    "mechanics": [],
    "gaps": [
     "Create a token that's a copy of target creature, except it has haste and \"At the beginning of the end step, exile this token.\""
-   ],
-   "forgeMissing": null
+   ]
   },
   {
    "name": "Kuldotha Forgemaster",
@@ -364,8 +275,7 @@
    "mechanics": [],
    "gaps": [
     "{T}, Sacrifice three artifacts: Search your library for an artifact card, put it onto the battlefield, then shuffle."
-   ],
-   "forgeMissing": []
+   ]
   },
   {
    "name": "Oswald Fiddlebender",
@@ -377,8 +287,40 @@
    "gaps": [
     "Magical Tinkering — {W}, {T}, Sacrifice an artifact: Search your library for an artifact card with mana value equal to 1 plus the sacrificed artifact's mana value, put it onto the battlefield, then shuffle.",
     "Activate only as a sorcery."
-   ],
-   "forgeMissing": []
+   ]
+  },
+  {
+   "name": "Second Sunrise",
+   "tier": "T4",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Each player returns to the battlefield all artifact, creature, enchantment, and land cards in their graveyard that were put there from the battlefield this turn."
+   ]
+  },
+  {
+   "name": "Triplicate Titan",
+   "tier": "T4",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this creature dies, create a 3/3 colorless Golem artifact creature token with flying, a 3/3 colorless Golem artifact creature token with vigilance, and a 3/3 colorless Golem artifact creature token with trample."
+   ]
+  },
+  {
+   "name": "Wurmcoil Engine",
+   "tier": "T4",
+   "band": "A",
+   "theme": "graveyard",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "When this creature dies, create a 3/3 colorless Phyrexian Wurm artifact creature token with deathtouch and a 3/3 colorless Phyrexian Wurm artifact creature token with lifelink."
+   ]
   }
  ],
  "review": []

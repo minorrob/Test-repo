@@ -1,57 +1,57 @@
 card,handoff_tier,complexity,session,theme,unbuilt_mechanics,unsupported_sentences,first_unsupported_sentence
 "Adeliz, the Cinder Wind",T1,easy,W1-S04,tokens,,1,"Whenever you cast an instant or sorcery spell, Wizards you control get +1/+1 until end of turn."
 "Azami, Lady of Scrolls",T1,easy,W1-S01,spells,,1,Tap an untapped Wizard you control: Draw a card.
-"Baral, Chief of Compliance",T1,moderate,W1-S01,spells,,2,"Whenever a spell or ability you control counters a spell, you may draw a card."
-Blood Fountain,T1,moderate,W1-S03,graveyard,blood token,2,"When this artifact enters, create a Blood token. (It's an artifact with ""{1}, {T}, Discard a card, Sacrifice this token: Draw a card."")"
-Bloodline Necromancer,T1,easy,W1-S03,graveyard,,1,"When this creature enters, you may return target Vampire or Wizard creature card from your graveyard to the battlefield."
-Blue Sun's Zenith,T1,easy,W1-S03,graveyard,,1,Target player draws X cards.
+"Baral, Chief of Compliance",T1,easy,W1-S01,spells,,2,"Whenever a spell or ability you control counters a spell, you may draw a card."
+Blood Fountain,T1,moderate,W1-S04,graveyard,blood token,2,"When this artifact enters, create a Blood token. (It's an artifact with ""{1}, {T}, Discard a card, Sacrifice this token: Draw a card."")"
+Bloodline Necromancer,T1,easy,W1-S04,graveyard,,1,"When this creature enters, you may return target Vampire or Wizard creature card from your graveyard to the battlefield."
+Blue Sun's Zenith,T1,easy,W1-S04,graveyard,,1,Target player draws X cards.
 Bonus Round,T1,easy,W1-S01,spells,,1,"Until end of turn, whenever a player casts an instant or sorcery spell, that player copies it and may choose new targets for the copy."
 Desperate Ritual,T1,complex,W1-S03,mana,splice,1,"Splice onto Arcane {1}{R} (As you cast an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)"
-Docent of Perfection,T1,easy,W1-S03,walkers,,0,
-Expansion // Explosion,T1,easy,W1-S03,walkers,,0,
+Docent of Perfection,T1,easy,W1-S01,walkers,,0,
+Expansion // Explosion,T1,easy,W1-S01,walkers,,0,
 Galecaster Colossus,T1,easy,W1-S01,spells,,1,Tap an untapped Wizard you control: Return target nonland permanent you don't control to its owner's hand.
 "Garruk, Primal Hunter",T1,moderate,W1-S01,walkers,,3,+1: Create a 3/3 green Beast creature token.
-Goblin Sharpshooter,T1,easy,W1-S03,graveyard,,1,"Whenever a creature dies, untap this creature."
+Goblin Sharpshooter,T1,easy,W1-S04,graveyard,,1,"Whenever a creature dies, untap this creature."
 Harbinger of the Tides,T1,easy,W1-S02,stack,,2,You may cast this spell as though it had flash if you pay {2} more to cast it. (You may cast it any time you could cast an instant.)
 "Inalla, Archmage Ritualist",T1,complex,W1-S04,tokens,eminence,5,"Eminence — Whenever another nontoken Wizard you control enters, if Inalla is in the command zone or on the battlefield, you may pay {1}."
-Increasing Vengeance,T1,complex,W1-S02,stack,,3,Copy target instant or sorcery spell you control.
+Increasing Vengeance,T1,moderate,W1-S02,stack,,3,Copy target instant or sorcery spell you control.
 Mana Echoes,T1,easy,W1-S01,spells,,1,"Whenever a creature enters, you may add an amount of {C} equal to the number of creatures you control that share a creature type with it."
-Merchant Scroll,T1,easy,W1-S02,spells,,1,"Search your library for a blue instant card, reveal that card, put it into your hand, then shuffle."
+Merchant Scroll,T1,easy,W1-S01,spells,,1,"Search your library for a blue instant card, reveal that card, put it into your hand, then shuffle."
 Mind's Desire,T1,moderate,W1-S02,stack,,3,Shuffle your library.
-"Naban, Dean of Iteration",T1,easy,W1-S02,spells,,1,"If a Wizard you control entering causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time."
+"Naban, Dean of Iteration",T1,easy,W1-S01,spells,,1,"If a Wizard you control entering causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time."
 "Naru Meha, Master Wizard",T1,moderate,W1-S02,stack,,3,"When Naru Meha enters, copy target instant or sorcery spell you control."
 Ni'Var Science Academy,T1,moderate,W1-S03,mana,,4,When this land enters untapped
 "Nissa, Who Shakes the World",T1,complex,W1-S01,walkers,,5,"Whenever you tap a Forest for mana, add an additional {G}."
-Oracle of Tragedy,T1,moderate,W1-S03,graveyard,,4,When this creature enters or dies
+Oracle of Tragedy,T1,moderate,W1-S04,graveyard,,4,When this creature enters or dies
 Patron Wizard,T1,easy,W1-S02,stack,,1,Tap an untapped Wizard you control: Counter target spell unless its controller pays {1}.
-"Ral, Monsoon Mage // Ral, Leyline Prodigy",T1,complex,W1-S01,walkers,flip a coin,0,
+"Ral, Monsoon Mage // Ral, Leyline Prodigy",T1,moderate,W1-S01,walkers,flip a coin,0,
 Reiterate,T1,complex,W1-S02,stack,buyback,1,"Buyback {3} (You may pay an additional {3} as you cast this spell. If you do, put this card into your hand as it resolves.)"
 Retrofitter Foundry,T1,moderate,W1-S04,tokens,,3,"{2}, {T}: Create a 1/1 colorless Servo artifact creature token."
 Riptide Laboratory,T1,easy,W1-S02,mana,,1,"{1}{U}, {T}: Return target Wizard you control to its owner's hand."
 Runaway Steam-Kin,T1,easy,W1-S02,mana,,2,"Whenever you cast a red spell, if this creature has fewer than three +1/+1 counters on it, put a +1/+1 counter on this creature."
 Sage of Fables,T1,easy,W1-S04,tokens,,2,Each other Wizard creature you control enters with an additional +1/+1 counter on it.
-Sea Gate Oracle,T1,easy,W1-S02,spells,,2,"When this creature enters, look at the top two cards of your library."
+Sea Gate Oracle,T1,easy,W1-S01,spells,,2,"When this creature enters, look at the top two cards of your library."
 Sea Gate Stormcaller,T1,complex,W1-S02,stack,kicker,4,Kicker {4}{U}
-Snapcaster Mage,T1,easy,W1-S03,graveyard,,2,"When this creature enters, target instant or sorcery card in your graveyard gains flashback until end of turn."
+Snapcaster Mage,T1,easy,W1-S04,graveyard,,2,"When this creature enters, target instant or sorcery card in your graveyard gains flashback until end of turn."
 "Sokenzan, Crucible of Defiance",T1,moderate,W1-S03,mana,,3,"Channel — {3}{R}, Discard this card: Create two 1/1 colorless Spirit creature tokens."
-Solve the Equation,T1,easy,W1-S02,spells,,1,"Search your library for an instant or sorcery card, reveal it, put it into your hand, then shuffle."
+Solve the Equation,T1,easy,W1-S03,spells,,1,"Search your library for an instant or sorcery card, reveal it, put it into your hand, then shuffle."
 Spellseeker,T1,easy,W1-S03,spells,,1,"When this creature enters, you may search your library for an instant or sorcery card with mana value 2 or less, reveal it, put it into your hand, then shuffle."
-Stonybrook Banneret,T1,moderate,W1-S04,combat,,1,Merfolk spells and Wizard spells you cast cost {1} less to cast.
+Stonybrook Banneret,T1,easy,W1-S03,combat,,1,Merfolk spells and Wizard spells you cast cost {1} less to cast.
 Theorist's Sanctum,T1,moderate,W1-S03,mana,,3,"As this land enters, you may behold a Jace."
 Turnabout,T1,easy,W1-S03,spells,,2,"Choose artifact, creature, or land."
 Twinflame,T1,complex,W1-S04,tokens,strive,4,Strive — This spell costs {2}{R} more to cast for each target beyond the first.
 Vedalken Aethermage,T1,easy,W1-S03,spells,,2,"When this creature enters, return target Sliver to its owner's hand."
 Voidmage Prodigy,T1,moderate,W1-S02,stack,morph,2,"{U}{U}, Sacrifice a Wizard: Counter target spell."
-Assault Strobe,T2,easy,W1-S04,combat,,1,Target creature gains double strike until end of turn. (It deals both first-strike and regular combat damage.)
+Assault Strobe,T2,easy,W1-S03,combat,,1,Target creature gains double strike until end of turn. (It deals both first-strike and regular combat damage.)
 Basking Broodscale,T2,easy,W1-S02,mana,,1,"Whenever one or more +1/+1 counters are put on this creature, you may create a 0/1 colorless Eldrazi Spawn creature token with ""Sacrifice this token: Add {C}."""
 Birchlore Rangers,T2,moderate,W1-S02,stack,morph,2,Tap two untapped Elves you control: Add one mana of any color.
-Canopy Tactician,T2,promote,W1-S01,candidates,,0,
-Cantankerous Keepers,T2,easy,W1-S03,graveyard,,2,Affinity for Elves (This spell costs {1} less to cast for each Elf you control.)
-Combat Celebrant,T2,moderate,W1-S04,combat,,2,"If this creature hasn't been exerted this turn, you may exert it as it attacks."
-"D'Vana Tendi, Optimistic Ensign",T2,easy,W1-S03,graveyard,,1,{3}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+Canopy Tactician,T2,promote,W1-S02,candidates,,0,
+Cantankerous Keepers,T2,easy,W1-S04,graveyard,,2,Affinity for Elves (This spell costs {1} less to cast for each Elf you control.)
+Combat Celebrant,T2,easy,W1-S03,combat,,2,"If this creature hasn't been exerted this turn, you may exert it as it attacks."
+"D'Vana Tendi, Optimistic Ensign",T2,easy,W1-S04,graveyard,,1,{3}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
 "Deanna Troi, Psychic Counsel",T2,easy,W1-S04,tokens,,1,Other creatures you control enter with an additional +1/+1 counter on them.
-Desolation of Smaug,T2,easy,W1-S03,spells,,2,Add four mana in any combination of colors.
-"Dwynen, Gilt-Leaf Daen",T2,easy,W1-S04,combat,,1,"Whenever Dwynen attacks, you gain 1 life for each attacking Elf you control."
+Desolation of Smaug,T2,easy,W1-S04,spells,,2,Add four mana in any combination of colors.
+"Dwynen, Gilt-Leaf Daen",T2,easy,W1-S03,combat,,1,"Whenever Dwynen attacks, you gain 1 life for each attacking Elf you control."
 Elvish Clancaller,T2,easy,W1-S04,tokens,,1,"{4}{G}{G}, {T}: Search your library for a card named Elvish Clancaller, put it onto the battlefield, then shuffle."
 Elvish Harbinger,T2,easy,W1-S02,mana,,1,"When this creature enters, you may search your library for an Elf card, reveal it, then shuffle and put that card on top."
 Embercleave,T2,easy,W1-S04,combat,,2,This spell costs {1} less to cast for each attacking creature you control.
@@ -59,294 +59,294 @@ End-Raze Forerunners,T2,easy,W1-S04,combat,,1,"When this creature enters, other 
 Flamekin Village,T2,moderate,W1-S03,mana,,3,"As this land enters, you may reveal an Elemental card from your hand."
 Fleeting Reflection,T2,moderate,W1-S01,spells,,3,Target creature you control gains hexproof until end of turn.
 Fling,T2,easy,W1-S02,tokens,,1,Fling deals damage equal to the sacrificed creature's power to any target.
-Gathering Place,T2,easy,W1-S04,mana,,1,Activate only if this land entered this turn or if you control a basic land.
+Gathering Place,T2,easy,W1-S02,mana,,1,Activate only if this land entered this turn or if you control a basic land.
 Glimpse of Nature,T2,easy,W1-S04,spells,,1,"Whenever you cast a creature spell this turn, draw a card."
-Glorybringer,T2,easy,W1-S03,combat,,2,You may exert this creature as it attacks.
-Gluttonous Guest,T2,moderate,W1-S03,tokens,blood token,2,"When this creature enters, create a Blood token. (It's an artifact with ""{1}, {T}, Discard a card, Sacrifice this token: Draw a card."")"
+Glorybringer,T2,easy,W1-S04,combat,,2,You may exert this creature as it attacks.
+Gluttonous Guest,T2,moderate,W1-S04,tokens,blood token,2,"When this creature enters, create a Blood token. (It's an artifact with ""{1}, {T}, Discard a card, Sacrifice this token: Draw a card."")"
 Good-Fortune Unicorn,T2,easy,W1-S02,tokens,,1,"Whenever another creature you control enters, put a +1/+1 counter on that creature."
-Grafted Exoskeleton,T2,easy,W1-S03,combat,,2,Equipped creature gets +2/+2 and has infect. (It deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)
-Hall of the Bandit Lord,T2,easy,W1-S04,mana,,2,"{T}, Pay 3 life: Add {C}."
-Hard-Hitting Question,T2,promote,W1-S01,candidates,,0,
+Grafted Exoskeleton,T2,easy,W1-S04,combat,,2,Equipped creature gets +2/+2 and has infect. (It deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)
+Hall of the Bandit Lord,T2,easy,W1-S02,mana,,2,"{T}, Pay 3 life: Add {C}."
+Hard-Hitting Question,T2,promote,W1-S02,candidates,,0,
 Herd Baloth,T2,easy,W1-S02,tokens,,1,"Whenever one or more +1/+1 counters are put on this creature, you may create a 4/4 green Beast creature token."
-Heritage Druid,T2,easy,W1-S04,mana,,1,Tap three untapped Elves you control: Add {G}{G}{G}.
-Hexplate Wallbreaker,T2,moderate,W1-S04,combat,,4,"For Mirrodin! (When this Equipment enters, create a 2/2 red Rebel creature token, then attach this to it.)"
+Heritage Druid,T2,easy,W1-S02,mana,,1,Tap three untapped Elves you control: Add {G}{G}{G}.
+Hexplate Wallbreaker,T2,moderate,W1-S03,combat,,4,"For Mirrodin! (When this Equipment enters, create a 2/2 red Rebel creature token, then attach this to it.)"
 Ivy Lane Denizen,T2,easy,W1-S02,tokens,,1,"Whenever another green creature you control enters, put a +1/+1 counter on target creature."
 "Jace, the Mind Sculptor",T2,complex,W1-S01,walkers,,5,+2: Look at the top card of target player's library.
 Joraga Treespeaker,T2,moderate,W1-S01,walkers,level up,0,
-Juniper Order Ranger,T2,easy,W1-S01,tokens,,1,"Whenever another creature you control enters, put a +1/+1 counter on that creature and a +1/+1 counter on this creature."
-Leader's Talent,T2,easy,W1-S03,walkers,,0,
-Leaf-Crowned Visionary,T2,easy,W1-S01,tokens,,2,"Whenever you cast an Elf spell, you may pay {G}."
+Juniper Order Ranger,T2,easy,W1-S03,tokens,,1,"Whenever another creature you control enters, put a +1/+1 counter on that creature and a +1/+1 counter on this creature."
+Leader's Talent,T2,easy,W1-S01,walkers,,0,
+Leaf-Crowned Visionary,T2,easy,W1-S03,tokens,,2,"Whenever you cast an Elf spell, you may pay {G}."
 Nettle Sentinel,T2,easy,W1-S04,spells,,1,"Whenever you cast a green spell, you may untap this creature."
 New Generation's Technique,T2,easy,W1-S03,combat,,1,Sneak {2}{G} (You may cast this spell for {2}{G} if you also return an unblocked attacker you control to hand during the declare blockers step.)
-Pet Avengers,T2,easy,W1-S01,tokens,,1,Power-up — {6}{G}: Put a +1/+1 counter on this creature and create a 3/2 white Hero creature token with vigilance. (Activate each power-up ability only once. Reduce the cost by its mana cost if it entered this turn.)
+Pet Avengers,T2,easy,W1-S03,tokens,,1,Power-up — {6}{G}: Put a +1/+1 counter on this creature and create a 3/2 white Hero creature token with vigilance. (Activate each power-up ability only once. Reduce the cost by its mana cost if it entered this turn.)
 Regal Force,T2,easy,W1-S04,spells,,1,"When this creature enters, draw a card for each green creature you control."
-"Rith, Liberated Primeval",T2,easy,W1-S01,tokens,,2,Other Dragons you control have ward {2}.
+"Rith, Liberated Primeval",T2,easy,W1-S03,tokens,,2,Other Dragons you control have ward {2}.
 Savage Ventmaw,T2,easy,W1-S03,combat,,2,"Whenever this creature attacks, add {R}{R}{R}{G}{G}{G}."
-Scurry Oak,T2,easy,W1-S02,tokens,,1,"Whenever one or more +1/+1 counters are put on this creature, you may create a 1/1 green Squirrel creature token."
+Scurry Oak,T2,easy,W1-S04,tokens,,1,"Whenever one or more +1/+1 counters are put on this creature, you may create a 1/1 green Squirrel creature token."
 Staff of Domination,T2,moderate,W1-S01,spells,,3,"{2}, {T}: You gain 1 life."
-Sword of Fire and Ice,T2,easy,W1-S04,combat,,1,"Whenever equipped creature deals combat damage to a player, this Equipment deals 2 damage to any target and you draw a card."
-Sword of Truth and Justice,T2,easy,W1-S04,combat,,1,"Whenever equipped creature deals combat damage to a player, put a +1/+1 counter on a creature you control, then proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)"
-"Tenza, Godo's Maul",T2,easy,W1-S04,combat,,2,"As long as it's legendary, it gets an additional +2/+2."
-Two-Handed Axe,T2,easy,W1-S03,walkers,,0,
+Sword of Fire and Ice,T2,easy,W1-S03,combat,,1,"Whenever equipped creature deals combat damage to a player, this Equipment deals 2 damage to any target and you draw a card."
+Sword of Truth and Justice,T2,easy,W1-S03,combat,,1,"Whenever equipped creature deals combat damage to a player, put a +1/+1 counter on a creature you control, then proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)"
+"Tenza, Godo's Maul",T2,easy,W1-S03,combat,,2,"As long as it's legendary, it gets an additional +2/+2."
+Two-Handed Axe,T2,easy,W1-S01,walkers,,0,
 "Ugin, the Spirit Dragon",T2,moderate,W1-S01,walkers,,3,+2: Ugin deals 3 damage to any target.
-Unleash Fury,T2,easy,W1-S04,spells,,1,Double the power of target creature until end of turn.
+Unleash Fury,T2,easy,W1-S01,spells,,1,Double the power of target creature until end of turn.
 Wedding Announcement // Wedding Festivity,T2,easy,W1-S01,walkers,,0,
-Wirewood Channeler,T2,easy,W1-S04,mana,,1,"{T}: Add X mana of any one color, where X is the number of Elves on the battlefield."
-World at War,T2,moderate,W1-S04,combat,,2,"After the second main phase this turn, there's an additional combat phase followed by an additional main phase."
+Wirewood Channeler,T2,easy,W1-S02,mana,,1,"{T}: Add X mana of any one color, where X is the number of Elves on the battlefield."
+World at War,T2,moderate,W1-S03,combat,,2,"After the second main phase this turn, there's an additional combat phase followed by an additional main phase."
 Abzan Falconer,T3,complex,W2-S09,tokens,outlast,1,"Outlast {W} ({W}, {T}: Put a +1/+1 counter on this creature. Outlast only as a sorcery.)"
-Action News Crew,T3,easy,W2-S10,tokens,,2,"Channel — {6}, Discard this card: Put a +1/+1 counter on each creature you control."
-"Akiri, Fearless Voyager",T3,moderate,W2-S02,combat,,3,"Whenever you attack a player with one or more equipped creatures, draw a card."
+Action News Crew,T3,easy,W2-S09,tokens,,2,"Channel — {6}, Discard this card: Put a +1/+1 counter on each creature you control."
+"Akiri, Fearless Voyager",T3,moderate,W2-S06,combat,,3,"Whenever you attack a player with one or more equipped creatures, draw a card."
 Antagonist Incorporator,T3,easy,W2-S10,combat,,2,"Artifact creatures you control have ""Whenever this creature deals combat damage to a player, you may pay {1}."
-Apex Altisaur,T3,easy,W2-S01,spells,,2,"When this creature enters, it fights up to one target creature you don't control."
-Bane of Progress,T3,easy,W2-S10,tokens,,2,"When this creature enters, destroy all artifacts and enchantments."
-Basri's Lieutenant,T3,easy,W2-S04,graveyard,,1,"Whenever this creature or another creature you control dies, if it had a +1/+1 counter on it, create a 2/2 white Knight creature token with vigilance."
+Apex Altisaur,T3,easy,W2-S08,spells,,2,"When this creature enters, it fights up to one target creature you don't control."
+Bane of Progress,T3,easy,W2-S09,tokens,,2,"When this creature enters, destroy all artifacts and enchantments."
+Basri's Lieutenant,T3,easy,W2-S01,graveyard,,1,"Whenever this creature or another creature you control dies, if it had a +1/+1 counter on it, create a 2/2 white Knight creature token with vigilance."
 Batterskull,T3,easy,W2-S10,combat,,1,{3}: Return this Equipment to its owner's hand.
-Beorn's Hospitality,T3,easy,W2-S10,tokens,,2,"Landfall — Whenever a land you control enters, put a +1/+1 counter on target creature you control."
-"Beorn, Reluctant Host // Till and Tend",T3,easy,W2-S04,walkers,,0,
-Blighted Woodland,T3,easy,W2-S03,mana,,1,"{3}{G}, {T}, Sacrifice this land: Search your library for up to two basic land cards, put them onto the battlefield tapped, then shuffle."
+Beorn's Hospitality,T3,easy,W2-S09,tokens,,2,"Landfall — Whenever a land you control enters, put a +1/+1 counter on target creature you control."
+"Beorn, Reluctant Host // Till and Tend",T3,easy,W2-S02,walkers,,0,
+Blighted Woodland,T3,easy,W2-S05,mana,,1,"{3}{G}, {T}, Sacrifice this land: Search your library for up to two basic land cards, put them onto the battlefield tapped, then shuffle."
 Bloodforged Battle-Axe,T3,easy,W2-S10,combat,,1,"Whenever equipped creature deals combat damage to a player, create a token that's a copy of this Equipment."
-Bruenor Battlehammer,T3,moderate,W2-S02,combat,,2,Each creature you control gets +2/+0 for each Equipment attached to it.
-Burgeoning,T3,moderate,W2-S01,spells,,1,"Whenever an opponent plays a land, you may put a land card from your hand onto the battlefield."
-Camaraderie,T3,easy,W2-S10,tokens,,1,"You gain X life and draw X cards, where X is the number of creatures you control."
-"Chandra, Awakened Inferno",T3,moderate,W2-S06,walkers,,4,"+2: Each opponent gets an emblem with ""At the beginning of your upkeep, this emblem deals 1 damage to you."""
-"Chandra, Torch of Defiance",T3,complex,W2-S04,walkers,,6,+1: Exile the top card of your library.
-Chromatic Star,T3,easy,W2-S04,graveyard,,2,"{1}, {T}, Sacrifice this artifact: Add one mana of any color."
-Comeuppance,T3,moderate,W2-S01,spells,,3,Prevent all damage that would be dealt to you and planeswalkers you control this turn by sources you don't control.
-Confusticate and Bebother,T3,moderate,W2-S03,stack,,3,Choose one —
-Crested Sunmare,T3,easy,W2-S07,tokens,,2,Other Horses you control have indestructible.
-Cruel Truths,T3,easy,W2-S04,graveyard,,1,"Surveil 2, then draw two cards."
-Dack Fayden,T3,moderate,W2-S04,walkers,,3,"+1: Target player draws two cards, then discards two cards."
-Damage Control Crew,T3,moderate,W2-S07,graveyard,,4,When this creature enters
-"Daretti, Scrap Savant",T3,moderate,W2-S05,walkers,,4,"+2: Discard up to two cards, then draw that many cards."
-Darkest Hour,T3,easy,W2-S01,spells,,1,All creatures are black.
-Deadeye Navigator,T3,complex,W2-S01,spells,soulbond,1,"As long as Deadeye Navigator is paired with another creature, each of those creatures has ""{1}{U}: Exile this creature, then return it to the battlefield under your control."""
-Deeproot Wayfinder,T3,easy,W2-S04,graveyard,,1,"Whenever this creature deals combat damage to a player or battle, surveil 1, then you may return a land card from your graveyard to the battlefield tapped. (To surveil 1, look at the top card of your library. You may put that card into your graveyard.)"
-Deploy to the Front,T3,easy,W2-S07,tokens,,1,"Create X 1/1 white Soldier creature tokens, where X is the number of creatures on the battlefield."
-Dragonlord Atarka,T3,easy,W2-S10,combat,,1,"When Dragonlord Atarka enters, it deals 5 damage divided as you choose among any number of target creatures and/or planeswalkers your opponents control."
-Duskwatch Recruiter,T3,easy,W2-S04,walkers,,0,
+Bruenor Battlehammer,T3,easy,W2-S10,combat,,2,Each creature you control gets +2/+0 for each Equipment attached to it.
+Burgeoning,T3,easy,W2-S08,spells,,1,"Whenever an opponent plays a land, you may put a land card from your hand onto the battlefield."
+Camaraderie,T3,easy,W2-S09,tokens,,1,"You gain X life and draw X cards, where X is the number of creatures you control."
+"Chandra, Awakened Inferno",T3,moderate,W2-S04,walkers,,4,"+2: Each opponent gets an emblem with ""At the beginning of your upkeep, this emblem deals 1 damage to you."""
+"Chandra, Torch of Defiance",T3,complex,W2-S02,walkers,,6,+1: Exile the top card of your library.
+Chromatic Star,T3,easy,W2-S01,graveyard,,2,"{1}, {T}, Sacrifice this artifact: Add one mana of any color."
+Comeuppance,T3,moderate,W2-S08,spells,,3,Prevent all damage that would be dealt to you and planeswalkers you control this turn by sources you don't control.
+Confusticate and Bebother,T3,moderate,W2-S05,stack,,3,Choose one —
+Crested Sunmare,T3,easy,W2-S01,tokens,,2,Other Horses you control have indestructible.
+Cruel Truths,T3,easy,W2-S01,graveyard,,1,"Surveil 2, then draw two cards."
+Dack Fayden,T3,moderate,W2-S03,walkers,,3,"+1: Target player draws two cards, then discards two cards."
+Damage Control Crew,T3,moderate,W2-S01,graveyard,,4,When this creature enters
+"Daretti, Scrap Savant",T3,moderate,W2-S04,walkers,,4,"+2: Discard up to two cards, then draw that many cards."
+Darkest Hour,T3,easy,W2-S08,spells,,1,All creatures are black.
+Deadeye Navigator,T3,moderate,W2-S08,spells,soulbond,1,"As long as Deadeye Navigator is paired with another creature, each of those creatures has ""{1}{U}: Exile this creature, then return it to the battlefield under your control."""
+Deeproot Wayfinder,T3,easy,W2-S01,graveyard,,1,"Whenever this creature deals combat damage to a player or battle, surveil 1, then you may return a land card from your graveyard to the battlefield tapped. (To surveil 1, look at the top card of your library. You may put that card into your graveyard.)"
+Deploy to the Front,T3,easy,W2-S01,tokens,,1,"Create X 1/1 white Soldier creature tokens, where X is the number of creatures on the battlefield."
+Dragonlord Atarka,T3,easy,W2-S06,combat,,1,"When Dragonlord Atarka enters, it deals 5 damage divided as you choose among any number of target creatures and/or planeswalkers your opponents control."
+Duskwatch Recruiter,T3,easy,W2-S02,walkers,,0,
 Eldritch Evolution,T3,moderate,W2-S10,tokens,,3,"Search your library for a creature card with mana value X or less, where X is 2 plus the sacrificed creature's mana value."
-"Elspeth, Knight-Errant",T3,easy,W2-S04,walkers,,2,+1: Target creature gets +3/+3 and gains flying until end of turn.
-Elven Raft-Steerer,T3,moderate,W2-S01,spells,,4,Landfall — Whenever a land you control enters
-Embermouth Sentinel,T3,easy,W2-S01,spells,,1,"If you control a Dragon, put that card onto the battlefield tapped instead."
-"Emmara, Soul of the Accord",T3,easy,W2-S07,tokens,,1,"Whenever Emmara becomes tapped, create a 1/1 white Soldier creature token with lifelink."
-Epic Experiment,T3,moderate,W2-S07,graveyard,,3,Exile the top X cards of your library.
-Exhume,T3,easy,W2-S05,graveyard,,1,Each player puts a creature card from their graveyard onto the battlefield.
-Federation Resupply,T3,easy,W2-S05,graveyard,,2,"Search your library for an Aura, Equipment, or Spacecraft card, reveal it, put it into your hand, then shuffle."
-Fighter Class,T3,moderate,W2-S06,walkers,,0,
-Finale of Glory,T3,easy,W2-S07,tokens,,1,"If X is 10 or more, also create X 4/4 white Angel creature tokens with flying and vigilance."
+"Elspeth, Knight-Errant",T3,easy,W2-S02,walkers,,2,+1: Target creature gets +3/+3 and gains flying until end of turn.
+Elven Raft-Steerer,T3,moderate,W2-S08,spells,,4,Landfall — Whenever a land you control enters
+Embermouth Sentinel,T3,easy,W2-S08,spells,,1,"If you control a Dragon, put that card onto the battlefield tapped instead."
+"Emmara, Soul of the Accord",T3,easy,W2-S01,tokens,,1,"Whenever Emmara becomes tapped, create a 1/1 white Soldier creature token with lifelink."
+Epic Experiment,T3,moderate,W2-S01,graveyard,,3,Exile the top X cards of your library.
+Exhume,T3,easy,W2-S07,graveyard,,1,Each player puts a creature card from their graveyard onto the battlefield.
+Federation Resupply,T3,easy,W2-S07,graveyard,,2,"Search your library for an Aura, Equipment, or Spacecraft card, reveal it, put it into your hand, then shuffle."
+Fighter Class,T3,easy,W2-S02,walkers,,0,
+Finale of Glory,T3,easy,W2-S01,tokens,,1,"If X is 10 or more, also create X 4/4 white Angel creature tokens with flying and vigilance."
 Forge Anew,T3,moderate,W2-S07,graveyard,,3,"When this enchantment enters, return target Equipment card from your graveyard to the battlefield."
-Futurist Forge,T3,easy,W2-S08,tokens,,1,"{3}{U}, Sacrifice this artifact: Draw two cards."
-"Gadwick, the Wizened",T3,easy,W2-S01,spells,,2,"When Gadwick enters, draw X cards."
-Gaea's Blessing,T3,easy,W2-S05,graveyard,,2,Target player shuffles up to three target cards from their graveyard into their library.
-"Garruk, Cursed Huntsman",T3,moderate,W2-S04,walkers,,3,"0: Create two 2/2 black and green Wolf creature tokens with ""When this token dies, put a loyalty counter on each Garruk you control."""
+Futurist Forge,T3,easy,W2-S02,tokens,,1,"{3}{U}, Sacrifice this artifact: Draw two cards."
+"Gadwick, the Wizened",T3,easy,W2-S04,spells,,2,"When Gadwick enters, draw X cards."
+Gaea's Blessing,T3,easy,W2-S07,graveyard,,2,Target player shuffles up to three target cards from their graveyard into their library.
+"Garruk, Cursed Huntsman",T3,moderate,W2-S02,walkers,,3,"0: Create two 2/2 black and green Wolf creature tokens with ""When this token dies, put a loyalty counter on each Garruk you control."""
 Gearbane Orangutan,T3,complex,W2-S10,tokens,,5,When this creature enters
-Genesis Wave,T3,moderate,W2-S08,graveyard,,3,Reveal the top X cards of your library.
-Golgari Findbroker,T3,easy,W2-S05,graveyard,,1,"When this creature enters, return target permanent card from your graveyard to your hand."
-Grand Architect,T3,moderate,W2-S03,mana,,3,{U}: Target artifact creature becomes blue until end of turn.
-"Halvar, God of Battle // Sword of the Realms",T3,easy,W2-S04,walkers,,0,
-Henchbots,T3,easy,W2-S06,graveyard,,1,"When this creature enters, exile target tapped creature an opponent controls until this creature leaves the battlefield."
-Hoarding Dragon,T3,easy,W2-S06,graveyard,,2,"When this creature enters, you may search your library for an artifact card, exile it, then shuffle."
-Hornet Queen,T3,easy,W2-S08,tokens,,1,"When this creature enters, create four 1/1 green Insect creature tokens with flying and deathtouch."
-Hydra Omnivore,T3,easy,W2-S10,combat,,1,"Whenever this creature deals combat damage to an opponent, it deals that much damage to each other opponent."
-Hydraulic Helper,T3,easy,W2-S03,mana,,1,This mana can't be spent to cast a nonartifact spell.
-Hydroid Krasis,T3,easy,W2-S10,combat,,2,"When you cast this spell, you gain half X life and draw half X cards."
-Iron Hills Blacksmith,T3,easy,W2-S10,combat,,1,"When this creature enters, create a colorless Equipment artifact token named Axe with ""Equipped creature gets +1/+0"" and equip {2}."
-"Jace, Wielder of Mysteries",T3,complex,W2-S05,walkers,,4,+1: Target player mills two cards.
-Jaya's Immolating Inferno,T3,easy,W2-S09,spells,,2,(You may cast a legendary sorcery only if you control a legendary creature or planeswalker.)
+Genesis Wave,T3,moderate,W2-S01,graveyard,,3,Reveal the top X cards of your library.
+Golgari Findbroker,T3,easy,W2-S07,graveyard,,1,"When this creature enters, return target permanent card from your graveyard to your hand."
+Grand Architect,T3,moderate,W2-S05,mana,,3,{U}: Target artifact creature becomes blue until end of turn.
+"Halvar, God of Battle // Sword of the Realms",T3,easy,W2-S03,walkers,,0,
+Henchbots,T3,easy,W2-S02,graveyard,,1,"When this creature enters, exile target tapped creature an opponent controls until this creature leaves the battlefield."
+Hoarding Dragon,T3,easy,W2-S02,graveyard,,2,"When this creature enters, you may search your library for an artifact card, exile it, then shuffle."
+Hornet Queen,T3,easy,W2-S02,tokens,,1,"When this creature enters, create four 1/1 green Insect creature tokens with flying and deathtouch."
+Hydra Omnivore,T3,easy,W2-S06,combat,,1,"Whenever this creature deals combat damage to an opponent, it deals that much damage to each other opponent."
+Hydraulic Helper,T3,easy,W2-S05,mana,,1,This mana can't be spent to cast a nonartifact spell.
+Hydroid Krasis,T3,easy,W2-S06,combat,,2,"When you cast this spell, you gain half X life and draw half X cards."
+Iron Hills Blacksmith,T3,easy,W2-S06,combat,,1,"When this creature enters, create a colorless Equipment artifact token named Axe with ""Equipped creature gets +1/+0"" and equip {2}."
+"Jace, Wielder of Mysteries",T3,moderate,W2-S02,walkers,,4,+1: Target player mills two cards.
+Jaya's Immolating Inferno,T3,easy,W2-S04,spells,,2,(You may cast a legendary sorcery only if you control a legendary creature or planeswalker.)
 Kaldra Compleat,T3,easy,W2-S10,combat,,1,"Equipped creature gets +5/+5 and has first strike, trample, indestructible, haste, and ""Whenever this creature deals combat damage to a creature, exile that creature."""
 "Karador, Ghost Chieftain",T3,moderate,W2-S07,graveyard,,2,This spell costs {1} less to cast for each creature card in your graveyard.
-Karn Liberated,T3,moderate,W2-S04,walkers,,4,+4: Target player exiles a card from their hand.
-Kaya the Inexorable,T3,moderate,W2-S05,walkers,,4,+1: Put a ghostform counter on up to one target nontoken creature.
-"Kinnan, Bonder Prodigy",T3,moderate,W2-S03,mana,,4,"Whenever you tap a nonland permanent for mana, add one mana of any type that permanent produced."
-Kitsune's Technique,T3,easy,W2-S06,graveyard,,2,Sneak {1}{U} (You may cast this spell for {1}{U} if you also return an unblocked attacker you control to hand during the declare blockers step.)
-"Klauth, Unrivaled Ancient",T3,moderate,W2-S02,combat,,3,"Whenever Klauth attacks, add X mana in any combination of colors, where X is the total power of attacking creatures."
-"Kogla, the Titan Ape",T3,moderate,W2-S02,combat,,4,"When Kogla enters, it fights up to one target creature you don't control."
-"Lady Octopus, Inspired Inventor",T3,easy,W2-S08,tokens,,2,"Whenever you draw your first or second card each turn, put an ingenuity counter on Lady Octopus."
-"Legion's Landing // Adanto, the First Fort",T3,easy,W2-S05,walkers,,0,
-Liliana of the Veil,T3,moderate,W2-S06,walkers,,4,+1: Each player discards a card.
-Lord of Extinction,T3,easy,W2-S06,graveyard,,1,Lord of Extinction's power and toughness are each equal to the number of cards in all graveyards.
+Karn Liberated,T3,moderate,W2-S03,walkers,,4,+4: Target player exiles a card from their hand.
+Kaya the Inexorable,T3,moderate,W2-S04,walkers,,4,+1: Put a ghostform counter on up to one target nontoken creature.
+"Kinnan, Bonder Prodigy",T3,moderate,W2-S05,mana,,4,"Whenever you tap a nonland permanent for mana, add one mana of any type that permanent produced."
+Kitsune's Technique,T3,easy,W2-S02,graveyard,,2,Sneak {1}{U} (You may cast this spell for {1}{U} if you also return an unblocked attacker you control to hand during the declare blockers step.)
+"Klauth, Unrivaled Ancient",T3,moderate,W2-S06,combat,,3,"Whenever Klauth attacks, add X mana in any combination of colors, where X is the total power of attacking creatures."
+"Kogla, the Titan Ape",T3,moderate,W2-S06,combat,,4,"When Kogla enters, it fights up to one target creature you don't control."
+"Lady Octopus, Inspired Inventor",T3,easy,W2-S02,tokens,,2,"Whenever you draw your first or second card each turn, put an ingenuity counter on Lady Octopus."
+"Legion's Landing // Adanto, the First Fort",T3,easy,W2-S03,walkers,,0,
+Liliana of the Veil,T3,moderate,W2-S02,walkers,,4,+1: Each player discards a card.
+Lord of Extinction,T3,easy,W2-S02,graveyard,,1,Lord of Extinction's power and toughness are each equal to the number of cards in all graveyards.
 Luminarch Ascension,T3,moderate,W2-S09,tokens,,3,"At the beginning of each opponent's end step, if you didn't lose life this turn, you may put a quest counter on this enchantment. (Damage causes loss of life.)"
 Magma Opus,T3,moderate,W2-S10,tokens,,4,Magma Opus deals 4 damage divided as you choose among any number of targets.
-Magnetic Snuffler,T3,easy,W2-S09,graveyard,,2,"When this creature enters, return target Equipment card from your graveyard to the battlefield attached to this creature."
-Maul of the Skyclaves,T3,easy,W2-S07,combat,,1,Equip {2}{W}{W}
-Meren of Clan Nel Toth,T3,moderate,W2-S08,graveyard,,4,"Whenever another creature you control dies, you get an experience counter."
-"Mikaeus, the Unhallowed",T3,complex,W2-S07,graveyard,intimidate,3,Intimidate (This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)
-"Mikey & Leo, Chaos & Order",T3,easy,W2-S08,tokens,,2,"Whenever you put a counter on a creature you control, draw a card."
-Mizzix of the Izmagnus,T3,easy,W2-S09,spells,,2,"Whenever you cast an instant or sorcery spell with mana value greater than the number of experience counters you have, you get an experience counter."
-Mnemonic Wall,T3,easy,W2-S09,graveyard,,1,"When this creature enters, you may return target instant or sorcery card from your graveyard to your hand."
-Monster Manual // Zoological Study,T3,easy,W2-S05,walkers,,0,
-Mugato,T3,promote,W2-S01,candidates,,0,
-"Multani, Yavimaya's Avatar",T3,easy,W2-S09,graveyard,,2,Multani gets +1/+1 for each land you control and each land card in your graveyard.
+Magnetic Snuffler,T3,easy,W2-S03,graveyard,,2,"When this creature enters, return target Equipment card from your graveyard to the battlefield attached to this creature."
+Maul of the Skyclaves,T3,easy,W2-S10,combat,,1,Equip {2}{W}{W}
+Meren of Clan Nel Toth,T3,moderate,W2-S01,graveyard,,4,"Whenever another creature you control dies, you get an experience counter."
+"Mikaeus, the Unhallowed",T3,complex,W2-S01,graveyard,intimidate,3,Intimidate (This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.)
+"Mikey & Leo, Chaos & Order",T3,easy,W2-S02,tokens,,2,"Whenever you put a counter on a creature you control, draw a card."
+Mizzix of the Izmagnus,T3,easy,W2-S04,spells,,2,"Whenever you cast an instant or sorcery spell with mana value greater than the number of experience counters you have, you get an experience counter."
+Mnemonic Wall,T3,easy,W2-S03,graveyard,,1,"When this creature enters, you may return target instant or sorcery card from your graveyard to your hand."
+Monster Manual // Zoological Study,T3,easy,W2-S03,walkers,,0,
+Mugato,T3,promote,W2-S05,candidates,,0,
+"Multani, Yavimaya's Avatar",T3,easy,W2-S03,graveyard,,2,Multani gets +1/+1 for each land you control and each land card in your graveyard.
 Mycoloth,T3,moderate,W2-S09,tokens,devour,2,"Devour 2 (As this creature enters, you may sacrifice any number of creatures. It enters with twice that many +1/+1 counters on it.)"
-Mycosynth Wellspring,T3,easy,W2-S09,graveyard,,1,"When this artifact enters or is put into a graveyard from the battlefield, you may search your library for a basic land card, reveal it, put it into your hand, then shuffle."
-Neoform,T3,easy,W2-S02,tokens,,1,"Search your library for a creature card with mana value equal to 1 plus the sacrificed creature's mana value, put that card onto the battlefield with an additional +1/+1 counter on it, then shuffle."
+Mycosynth Wellspring,T3,easy,W2-S03,graveyard,,1,"When this artifact enters or is put into a graveyard from the battlefield, you may search your library for a basic land card, reveal it, put it into your hand, then shuffle."
+Neoform,T3,easy,W2-S03,tokens,,1,"Search your library for a creature card with mana value equal to 1 plus the sacrificed creature's mana value, put that card onto the battlefield with an additional +1/+1 counter on it, then shuffle."
 Nether Traitor,T3,easy,W2-S04,graveyard,,2,"Whenever another creature is put into your graveyard from the battlefield, you may pay {B}."
-"Nicol Bolas, Dragon-God",T3,moderate,W2-S04,walkers,,4,Nicol Bolas has all loyalty abilities of all other planeswalkers on the battlefield.
-Nim Deathmantle,T3,complex,W2-S07,graveyard,intimidate,3,"Equipped creature gets +2/+2, has intimidate, and is a black Zombie. (A creature with intimidate can't be blocked except by artifact creatures and/or creatures that share a color with it.)"
-Noose Constrictor,T3,easy,W2-S02,tokens,,1,Discard a card: This creature gets +1/+1 until end of turn.
-Novice Inspector,T3,easy,W2-S02,tokens,,1,"When this creature enters, investigate. (Create a Clue token. It's an artifact with ""{2}, Sacrifice this token: Draw a card."")"
-Oath of Jace,T3,easy,W2-S09,spells,,2,"When Oath of Jace enters, draw three cards, then discard two cards."
-Oberth-Class Starship,T3,easy,W2-S09,spells,,1,"When this Spacecraft enters, search your library for a basic Plains card, reveal it, put it into your hand, then shuffle."
-Oblivion Crown,T3,easy,W2-S02,tokens,,1,"Enchanted creature has ""Discard a card: This creature gets +1/+1 until end of turn."""
+"Nicol Bolas, Dragon-God",T3,moderate,W2-S03,walkers,,4,Nicol Bolas has all loyalty abilities of all other planeswalkers on the battlefield.
+Nim Deathmantle,T3,complex,W2-S01,graveyard,intimidate,3,"Equipped creature gets +2/+2, has intimidate, and is a black Zombie. (A creature with intimidate can't be blocked except by artifact creatures and/or creatures that share a color with it.)"
+Noose Constrictor,T3,easy,W2-S03,tokens,,1,Discard a card: This creature gets +1/+1 until end of turn.
+Novice Inspector,T3,easy,W2-S03,tokens,,1,"When this creature enters, investigate. (Create a Clue token. It's an artifact with ""{2}, Sacrifice this token: Draw a card."")"
+Oath of Jace,T3,easy,W2-S04,spells,,2,"When Oath of Jace enters, draw three cards, then discard two cards."
+Oberth-Class Starship,T3,easy,W2-S06,spells,,1,"When this Spacecraft enters, search your library for a basic Plains card, reveal it, put it into your hand, then shuffle."
+Oblivion Crown,T3,easy,W2-S03,tokens,,1,"Enchanted creature has ""Discard a card: This creature gets +1/+1 until end of turn."""
 Open the Vaults,T3,easy,W2-S04,graveyard,,1,Return all artifact and enchantment cards from all graveyards to the battlefield under their owners' control. (Auras with nothing to enchant remain in graveyards.)
-"Pantlaza, Sun-Favored",T3,moderate,W2-S01,spells,discover,2,"Whenever Pantlaza or another Dinosaur you control enters, you may discover X, where X is that creature's toughness."
-Pathbreaker Ibex,T3,easy,W2-S07,combat,,1,"Whenever this creature attacks, creatures you control gain trample and get +X/+X until end of turn, where X is the greatest power among creatures you control."
+"Pantlaza, Sun-Favored",T3,moderate,W2-S08,spells,discover,2,"Whenever Pantlaza or another Dinosaur you control enters, you may discover X, where X is that creature's toughness."
+Pathbreaker Ibex,T3,easy,W2-S10,combat,,1,"Whenever this creature attacks, creatures you control gain trample and get +X/+X until end of turn, where X is the greatest power among creatures you control."
 Phyrexian Reclamation,T3,easy,W2-S04,graveyard,,1,"{1}{B}, Pay 2 life: Return target creature card from your graveyard to your hand."
-Pili-Pala,T3,easy,W2-S03,mana,,1,"{2}, {Q}: Add one mana of any color. ({Q} is the untap symbol.)"
+Pili-Pala,T3,easy,W2-S05,mana,,1,"{2}, {Q}: Add one mana of any color. ({Q} is the untap symbol.)"
 Puppet Crafting,T3,moderate,W2-S07,graveyard,,3,Enchant artifact or non-Aura enchantment
 Putrid Imp,T3,easy,W2-S04,graveyard,,2,Discard a card: This creature gains flying until end of turn.
-Quicksilver Amulet,T3,easy,W2-S02,spells,,1,"{4}, {T}: You may put a creature card from your hand onto the battlefield."
+Quicksilver Amulet,T3,easy,W2-S06,spells,,1,"{4}, {T}: You may put a creature card from your hand onto the battlefield."
 Ragamuffin Raptor,T3,easy,W2-S05,graveyard,,1,"When this creature enters, return up to one target creature or Food card from your graveyard to your hand."
-Raging Swordtooth,T3,easy,W2-S07,combat,,1,"When this creature enters, it deals 1 damage to each other creature."
-Ral's Reinforcements,T3,easy,W2-S03,tokens,,1,Create two 1/1 blue and red Elemental creature tokens.
-"Ral, Storm Conduit",T3,moderate,W2-S06,walkers,,3,"Whenever you cast or copy an instant or sorcery spell, Ral deals 1 damage to target opponent or planeswalker."
+Raging Swordtooth,T3,easy,W2-S10,combat,,1,"When this creature enters, it deals 1 damage to each other creature."
+Ral's Reinforcements,T3,easy,W2-S10,tokens,,1,Create two 1/1 blue and red Elemental creature tokens.
+"Ral, Storm Conduit",T3,moderate,W2-S04,walkers,,3,"Whenever you cast or copy an instant or sorcery spell, Ral deals 1 damage to target opponent or planeswalker."
 Ravenous Amulet,T3,moderate,W2-S10,tokens,,3,"{1}, {T}, Sacrifice a creature: Draw a card and put a soul counter on this artifact."
 Regisaur Alpha,T3,easy,W2-S07,combat,,2,Other Dinosaurs you control have haste.
 "Regna, the Redeemer",T3,moderate,W2-S09,tokens,,3,Partner with Krav
-Rite of Replication,T3,complex,W2-S09,tokens,kicker,3,Kicker {5} (You may pay an additional {5} as you cast this spell.)
+Rite of Replication,T3,moderate,W2-S10,tokens,kicker,3,Kicker {5} (You may pay an additional {5} as you cast this spell.)
 Roar of Reclamation,T3,easy,W2-S05,graveyard,,1,Each player returns all artifact cards from their graveyard to the battlefield.
-Rocket Launcher,T3,moderate,W2-S01,spells,,3,{2}: This artifact deals 1 damage to any target.
-"Saheeli, Sublime Artificer",T3,moderate,W2-S04,walkers,,2,"Whenever you cast a noncreature spell, create a 1/1 colorless Servo artifact creature token."
-"Sarkhan, Fireblood",T3,complex,W2-S06,walkers,,5,+1: You may discard a card.
-Saurian Explorer,T3,easy,W2-S03,mana,,1,"{6}: Create a tapped Planet land token named New Planet with ""{T}: Add one mana of any color."" Activate only as a sorcery."
-Seeker of Skybreak,T3,easy,W2-S02,spells,,1,{T}: Untap target creature.
-Selesnya Guildmage,T3,easy,W2-S03,tokens,,1,{3}{G}: Create a 1/1 green Saproling creature token.
-Shifting Ceratops,T3,easy,W2-S08,combat,,1,"{G}: This creature gains your choice of reach, trample, or haste until end of turn."
-"Shuri, Wakandan Inventor",T3,moderate,W2-S01,spells,,2,"{1}, {T}: Target artifact you control becomes a copy of a second target artifact you control until end of turn, except it isn't legendary."
-Silvan Reveler,T3,moderate,W2-S08,graveyard,,3,"If you discard a land card this way, put it from your graveyard onto the battlefield tapped."
-Skirge Familiar,T3,easy,W2-S07,mana,,1,Discard a card: Add {B}.
-Song of the Worldsoul,T3,easy,W2-S03,tokens,,1,"Whenever you cast a spell, populate. (Create a token that's a copy of a creature token you control.)"
-"Sorin, Lord of Innistrad",T3,moderate,W2-S05,walkers,,3,+1: Create a 1/1 black Vampire creature token with lifelink.
-"Sorin, Vengeful Bloodlord",T3,moderate,W2-S06,walkers,,4,"During your turn, creatures and planeswalkers you control have lifelink."
+Rocket Launcher,T3,moderate,W2-S08,spells,,3,{2}: This artifact deals 1 damage to any target.
+"Saheeli, Sublime Artificer",T3,moderate,W2-S02,walkers,,2,"Whenever you cast a noncreature spell, create a 1/1 colorless Servo artifact creature token."
+"Sarkhan, Fireblood",T3,complex,W2-S03,walkers,,5,+1: You may discard a card.
+Saurian Explorer,T3,easy,W2-S05,mana,,1,"{6}: Create a tapped Planet land token named New Planet with ""{T}: Add one mana of any color."" Activate only as a sorcery."
+Seeker of Skybreak,T3,easy,W2-S06,spells,,1,{T}: Untap target creature.
+Selesnya Guildmage,T3,easy,W2-S10,tokens,,1,{3}{G}: Create a 1/1 green Saproling creature token.
+Shifting Ceratops,T3,easy,W2-S07,combat,,1,"{G}: This creature gains your choice of reach, trample, or haste until end of turn."
+"Shuri, Wakandan Inventor",T3,moderate,W2-S08,spells,,2,"{1}, {T}: Target artifact you control becomes a copy of a second target artifact you control until end of turn, except it isn't legendary."
+Silvan Reveler,T3,moderate,W2-S01,graveyard,,3,"If you discard a land card this way, put it from your graveyard onto the battlefield tapped."
+Skirge Familiar,T3,easy,W2-S10,mana,,1,Discard a card: Add {B}.
+Song of the Worldsoul,T3,easy,W2-S10,tokens,,1,"Whenever you cast a spell, populate. (Create a token that's a copy of a creature token you control.)"
+"Sorin, Lord of Innistrad",T3,moderate,W2-S03,walkers,,3,+1: Create a 1/1 black Vampire creature token with lifelink.
+"Sorin, Vengeful Bloodlord",T3,moderate,W2-S04,walkers,,4,"During your turn, creatures and planeswalkers you control have lifelink."
 Spine of Ish Sah,T3,easy,W2-S05,graveyard,,2,"When this artifact enters, destroy target permanent."
-Spore Frog,T3,moderate,W2-S02,combat,,1,Sacrifice this creature: Prevent all combat damage that would be dealt this turn.
-Staff of Compleation,T3,moderate,W2-S03,mana,,3,"{T}, Pay 1 life: Destroy target permanent you own."
-"Sting, Bilbo's Sword",T3,easy,W2-S08,combat,,2,"When Sting enters, put a hone counter on Sting for each creature target opponent controls."
+Spore Frog,T3,easy,W2-S07,combat,,1,Sacrifice this creature: Prevent all combat damage that would be dealt this turn.
+Staff of Compleation,T3,moderate,W2-S05,mana,,3,"{T}, Pay 1 life: Destroy target permanent you own."
+"Sting, Bilbo's Sword",T3,easy,W2-S07,combat,,2,"When Sting enters, put a hone counter on Sting for each creature target opponent controls."
 Stonehewer Giant,T3,easy,W2-S08,combat,,1,"{1}{W}, {T}: Search your library for an Equipment card, put it onto the battlefield, attach it to a creature you control, then shuffle."
 Stormbreath Dragon,T3,easy,W2-S08,combat,,2,"{5}{R}{R}: Monstrosity 3. (If this creature isn't monstrous, put three +1/+1 counters on it and it becomes monstrous.)"
-Stroke of Genius,T3,easy,W2-S02,spells,,1,Target player draws X cards.
-Sylvan Reclamation,T3,easy,W2-S02,spells,,1,Exile up to two target artifacts and/or enchantments.
-"Tamiyo, Collector of Tales",T3,moderate,W2-S04,walkers,,4,Spells and abilities your opponents control can't cause you to discard cards or sacrifice permanents.
-"Teferi, Master of Time",T3,moderate,W2-S05,walkers,,4,You may activate loyalty abilities of Teferi on any player's turn any time you could cast an instant.
-Temple Altisaur,T3,moderate,W2-S01,spells,,1,"If a source would deal damage to another Dinosaur you control, prevent all but 1 of that damage."
+Stroke of Genius,T3,easy,W2-S06,spells,,1,Target player draws X cards.
+Sylvan Reclamation,T3,easy,W2-S07,spells,,1,Exile up to two target artifacts and/or enchantments.
+"Tamiyo, Collector of Tales",T3,moderate,W2-S02,walkers,,4,Spells and abilities your opponents control can't cause you to discard cards or sacrifice permanents.
+"Teferi, Master of Time",T3,moderate,W2-S03,walkers,,4,You may activate loyalty abilities of Teferi on any player's turn any time you could cast an instant.
+Temple Altisaur,T3,easy,W2-S07,spells,,1,"If a source would deal damage to another Dinosaur you control, prevent all but 1 of that damage."
 Temporal Conqueror,T3,easy,W2-S05,graveyard,,2,Then return a land card from your graveyard to your hand.
-Tendershoot Dryad,T3,easy,W2-S03,tokens,,2,"At the beginning of each upkeep, create a 1/1 green Saproling creature token."
-Terastodon,T3,easy,W2-S06,graveyard,,2,"When this creature enters, you may destroy up to three target noncreature permanents."
-"Teysa, Orzhov Scion",T3,easy,W2-S06,graveyard,,2,Sacrifice three white creatures: Exile target creature.
-Tezzeret the Seeker,T3,moderate,W2-S06,walkers,,3,+1: Untap up to two target artifacts.
-The Binding of the Titans,T3,easy,W2-S05,walkers,,0,
-The Birth of Meletis,T3,easy,W2-S05,walkers,,0,
-The Ooze,T3,easy,W2-S06,graveyard,,2,"Whenever a creature you control with a +1/+1 counter on it leaves the battlefield, create a Mutagen token for each +1/+1 counter on it. (A Mutagen token is an artifact with ""{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery."")"
-The Scarlet Witch,T3,easy,W2-S10,spells,,1,"Instant and sorcery spells you cast with mana value 4 or greater cost {X} less to cast, where X is The Scarlet Witch's power."
-Thrakkus the Butcher,T3,easy,W2-S09,combat,,1,"Whenever Thrakkus attacks, double the power of each Dragon you control until end of turn."
-"Thranduil, Sindarin Liege // Silvan Rally",T3,easy,W2-S06,walkers,,0,
-Throne of the God-Pharaoh,T3,easy,W2-S10,spells,,1,"At the beginning of your end step, each opponent loses life equal to the number of tapped creatures you control."
-Titan of Industry,T3,complex,W2-S02,combat,,6,When this creature enters
-Tony Stark // The Invincible Iron Man,T3,easy,W2-S06,walkers,,0,
-Topiary Panther,T3,promote,W2-S01,candidates,,0,
-Triumph of the Hordes,T3,easy,W2-S09,combat,,1,"Until end of turn, creatures you control get +1/+1 and gain trample and infect. (Creatures with infect deal damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)"
-"Trostani, Selesnya's Voice",T3,easy,W2-S09,tokens,,2,"Whenever another creature you control enters, you gain life equal to that creature's toughness."
-"U.S.S. Enterprise-D, Galaxy-Class",T3,moderate,W2-S01,spells,,3,Whenever one or more charge counters are put on U.S.S.
-Ulvenwald Hydra,T3,easy,W2-S10,spells,,1,"When this creature enters, you may search your library for a land card, put it onto the battlefield tapped, then shuffle."
+Tendershoot Dryad,T3,easy,W2-S10,tokens,,2,"At the beginning of each upkeep, create a 1/1 green Saproling creature token."
+Terastodon,T3,easy,W2-S08,graveyard,,2,"When this creature enters, you may destroy up to three target noncreature permanents."
+"Teysa, Orzhov Scion",T3,easy,W2-S08,graveyard,,2,Sacrifice three white creatures: Exile target creature.
+Tezzeret the Seeker,T3,moderate,W2-S04,walkers,,3,+1: Untap up to two target artifacts.
+The Binding of the Titans,T3,easy,W2-S03,walkers,,0,
+The Birth of Meletis,T3,easy,W2-S04,walkers,,0,
+The Ooze,T3,easy,W2-S08,graveyard,,2,"Whenever a creature you control with a +1/+1 counter on it leaves the battlefield, create a Mutagen token for each +1/+1 counter on it. (A Mutagen token is an artifact with ""{1}, {T}, Sacrifice this token: Put a +1/+1 counter on target creature. Activate only as a sorcery."")"
+The Scarlet Witch,T3,easy,W2-S07,spells,,1,"Instant and sorcery spells you cast with mana value 4 or greater cost {X} less to cast, where X is The Scarlet Witch's power."
+Thrakkus the Butcher,T3,easy,W2-S08,combat,,1,"Whenever Thrakkus attacks, double the power of each Dragon you control until end of turn."
+"Thranduil, Sindarin Liege // Silvan Rally",T3,easy,W2-S04,walkers,,0,
+Throne of the God-Pharaoh,T3,easy,W2-S07,spells,,1,"At the beginning of your end step, each opponent loses life equal to the number of tapped creatures you control."
+Titan of Industry,T3,complex,W2-S06,combat,,6,When this creature enters
+Tony Stark // The Invincible Iron Man,T3,easy,W2-S04,walkers,,0,
+Topiary Panther,T3,promote,W2-S05,candidates,,0,
+Triumph of the Hordes,T3,easy,W2-S08,combat,,1,"Until end of turn, creatures you control get +1/+1 and gain trample and infect. (Creatures with infect deal damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)"
+"Trostani, Selesnya's Voice",T3,easy,W2-S06,tokens,,2,"Whenever another creature you control enters, you gain life equal to that creature's toughness."
+"U.S.S. Enterprise-D, Galaxy-Class",T3,moderate,W2-S08,spells,,3,Whenever one or more charge counters are put on U.S.S.
+Ulvenwald Hydra,T3,easy,W2-S09,spells,,1,"When this creature enters, you may search your library for a land card, put it onto the battlefield tapped, then shuffle."
 Underrealm Lich,T3,moderate,W2-S07,graveyard,,3,"If you would draw a card, instead look at the top three cards of your library, then put one into your hand and the rest into your graveyard."
-Unsparing Boltcaster,T3,easy,W2-S10,spells,,1,"When this creature enters, it deals 5 damage to target creature an opponent controls that was dealt damage this turn."
-Urban Evolution,T3,easy,W2-S07,mana,,1,You may play an additional land this turn.
+Unsparing Boltcaster,T3,easy,W2-S09,spells,,1,"When this creature enters, it deals 5 damage to target creature an opponent controls that was dealt damage this turn."
+Urban Evolution,T3,easy,W2-S10,mana,,1,You may play an additional land this turn.
 Urza's Ruinous Blast,T3,easy,W2-S09,spells,,2,(You may cast a legendary sorcery only if you control a legendary creature or planeswalker.)
-"Venser, the Sojourner",T3,moderate,W2-S04,walkers,,4,+2: Exile target permanent you own.
+"Venser, the Sojourner",T3,moderate,W2-S02,walkers,,4,+2: Exile target permanent you own.
 Vexing Drone,T3,easy,W2-S09,spells,,1,"When this creature enters, tap target creature an opponent controls."
-Vindictive Vampire,T3,easy,W2-S06,graveyard,,1,"Whenever another creature you control dies, this creature deals 1 damage to each opponent and you gain 1 life."
+Vindictive Vampire,T3,easy,W2-S08,graveyard,,1,"Whenever another creature you control dies, this creature deals 1 damage to each opponent and you gain 1 life."
 "Vorinclex, Voice of Hunger",T3,easy,W2-S09,combat,,1,"Whenever an opponent taps a land for mana, that land doesn't untap during its controller's next untap step."
-"Vraska, Golgari Queen",T3,moderate,W2-S06,walkers,,4,+2: You may sacrifice another permanent.
-Wakening Sun's Avatar,T3,easy,W2-S09,spells,,1,"When this creature enters, if you cast it from your hand, destroy all non-Dinosaur creatures."
-Wanderwine Prophets,T3,moderate,W2-S03,graveyard,extra turn,3,"Champion a Merfolk (When this enters, sacrifice it unless you exile another Merfolk you control. When this leaves the battlefield, that card returns to the battlefield.)"
-We Say Thee Nay!,T3,moderate,W2-S03,stack,,2,"Teamwork 2 (As an additional cost to cast this spell, you may tap any number of creatures you control with total power 2 or more.)"
-Whir of Invention,T3,easy,W2-S09,spells,,1,"Search your library for an artifact card with mana value X or less, put it onto the battlefield, then shuffle."
-Wild Mongrel,T3,easy,W2-S09,tokens,,1,Discard a card: This creature gets +1/+1 and becomes the color of your choice until end of turn.
-Wirewood Lodge,T3,easy,W2-S07,mana,,1,"{G}, {T}: Untap target Elf."
-Wooded Bastion,T3,easy,W2-S07,mana,,1,"{G/W}, {T}: Add {G}{G}, {G}{W}, or {W}{W}."
-World Shaper,T3,easy,W2-S02,graveyard,,2,"Whenever this creature attacks, you may mill three cards."
-Worm Harvest,T3,moderate,W2-S08,graveyard,retrace,2,Create a 1/1 black and green Worm creature token for each land card in your graveyard.
-Wrenn and Seven,T3,complex,W2-S05,walkers,,6,+1: Reveal the top four cards of your library.
-"Zada, Hedron Grinder",T3,easy,W2-S06,stack,,2,"Whenever you cast an instant or sorcery spell that targets only Zada, copy that spell for each other creature you control that the spell could target."
+"Vraska, Golgari Queen",T3,moderate,W2-S04,walkers,,4,+2: You may sacrifice another permanent.
+Wakening Sun's Avatar,T3,easy,W2-S04,spells,,1,"When this creature enters, if you cast it from your hand, destroy all non-Dinosaur creatures."
+Wanderwine Prophets,T3,moderate,W2-S05,graveyard,extra turn,3,"Champion a Merfolk (When this enters, sacrifice it unless you exile another Merfolk you control. When this leaves the battlefield, that card returns to the battlefield.)"
+We Say Thee Nay!,T3,moderate,W2-S05,stack,,2,"Teamwork 2 (As an additional cost to cast this spell, you may tap any number of creatures you control with total power 2 or more.)"
+Whir of Invention,T3,easy,W2-S04,spells,,1,"Search your library for an artifact card with mana value X or less, put it onto the battlefield, then shuffle."
+Wild Mongrel,T3,easy,W2-S06,tokens,,1,Discard a card: This creature gets +1/+1 and becomes the color of your choice until end of turn.
+Wirewood Lodge,T3,easy,W2-S10,mana,,1,"{G}, {T}: Untap target Elf."
+Wooded Bastion,T3,easy,W2-S10,mana,,1,"{G/W}, {T}: Add {G}{G}, {G}{W}, or {W}{W}."
+World Shaper,T3,easy,W2-S09,graveyard,,2,"Whenever this creature attacks, you may mill three cards."
+Worm Harvest,T3,moderate,W2-S01,graveyard,retrace,2,Create a 1/1 black and green Worm creature token for each land card in your graveyard.
+Wrenn and Seven,T3,complex,W2-S02,walkers,,6,+1: Reveal the top four cards of your library.
+"Zada, Hedron Grinder",T3,easy,W2-S05,stack,,2,"Whenever you cast an instant or sorcery spell that targets only Zada, copy that spell for each other creature you control that the spell could target."
 "Zopandrel, Hunger Dominus",T3,easy,W2-S09,combat,,1,"{G/P}{G/P}, Sacrifice two other creatures: Put an indestructible counter on Zopandrel. ({G/P} can be paid with either {G} or 2 life.)"
-"Ajani, Mentor of Heroes",T4,moderate,W2-S06,walkers,,4,"+1: Distribute three +1/+1 counters among one, two, or three target creatures you control."
-Atzocan Seer,T4,easy,W2-S02,graveyard,,1,Sacrifice this creature: Return target Dinosaur card from your graveyard to your hand.
-Basri Ket,T4,easy,W2-S06,walkers,,2,"−2: Whenever one or more nontoken creatures attack this turn, create that many 1/1 white Soldier creature tokens that are tapped and attacking."
-Battle Cry Goblin,T4,easy,W2-S07,combat,,2,{1}{R}: Goblins you control get +1/+0 and gain haste until end of turn.
-Birthing Pod,T4,moderate,W2-S10,tokens,,3,({G/P} can be paid with either {G} or 2 life.)
-Blast Zone,T4,moderate,W2-S03,mana,,3,This land enters with a charge counter on it.
-Bonehoard Dracosaur,T4,complex,W2-S02,combat,,4,"At the beginning of your upkeep, exile the top two cards of your library."
-Breath of Fury,T4,easy,W2-S07,combat,,2,"When enchanted creature deals combat damage to a player, sacrifice it and attach this Aura to a creature you control."
+"Ajani, Mentor of Heroes",T4,moderate,W2-S03,walkers,,4,"+1: Distribute three +1/+1 counters among one, two, or three target creatures you control."
+Atzocan Seer,T4,easy,W2-S09,graveyard,,1,Sacrifice this creature: Return target Dinosaur card from your graveyard to your hand.
+Basri Ket,T4,easy,W2-S04,walkers,,2,"−2: Whenever one or more nontoken creatures attack this turn, create that many 1/1 white Soldier creature tokens that are tapped and attacking."
+Battle Cry Goblin,T4,easy,W2-S09,combat,,2,{1}{R}: Goblins you control get +1/+0 and gain haste until end of turn.
+Birthing Pod,T4,moderate,W2-S09,tokens,,3,({G/P} can be paid with either {G} or 2 life.)
+Blast Zone,T4,moderate,W2-S05,mana,,3,This land enters with a charge counter on it.
+Bonehoard Dracosaur,T4,moderate,W2-S06,combat,,4,"At the beginning of your upkeep, exile the top two cards of your library."
+Breath of Fury,T4,easy,W2-S09,combat,,2,"When enchanted creature deals combat damage to a player, sacrifice it and attach this Aura to a creature you control."
 Call the Coppercoats,T4,complex,W2-S10,tokens,strive,3,Strive — This spell costs {1}{W} more to cast for each target beyond the first.
-Chromatic Sphere,T4,easy,W2-S08,mana,,2,"{1}, {T}, Sacrifice this artifact: Add one mana of any color."
-Coat of Arms,T4,easy,W2-S09,tokens,,1,"Each creature gets +1/+1 for each other creature on the battlefield that shares at least one creature type with it. (For example, if two Goblin Warriors and a Goblin Shaman are on the battlefield, each gets +2/+2.)"
-Conjurer's Bauble,T4,easy,W2-S02,graveyard,,2,"{T}, Sacrifice this artifact: Put up to one target card from your graveyard on the bottom of your library."
-Dance of the Dead,T4,moderate,W2-S08,graveyard,,4,"When this Aura enters, if it's on the battlefield, it loses ""enchant creature card in a graveyard"" and gains ""enchant creature put onto the battlefield with this Aura."" Put enchanted creature card onto the battlefield tapped under your control and attach this Aura to it."
-Elvish Champion,T4,easy,W2-S07,combat,,1,Other Elf creatures get +1/+1 and have forestwalk. (They can't be blocked as long as defending player controls a Forest.)
-Elvish Promenade,T4,easy,W2-S09,tokens,,1,Create a 1/1 green Elf Warrior creature token for each Elf you control.
+Chromatic Sphere,T4,easy,W2-S03,mana,,2,"{1}, {T}, Sacrifice this artifact: Add one mana of any color."
+Coat of Arms,T4,easy,W2-S06,tokens,,1,"Each creature gets +1/+1 for each other creature on the battlefield that shares at least one creature type with it. (For example, if two Goblin Warriors and a Goblin Shaman are on the battlefield, each gets +2/+2.)"
+Conjurer's Bauble,T4,easy,W2-S09,graveyard,,2,"{T}, Sacrifice this artifact: Put up to one target card from your graveyard on the bottom of your library."
+Dance of the Dead,T4,moderate,W2-S07,graveyard,,4,"When this Aura enters, if it's on the battlefield, it loses ""enchant creature card in a graveyard"" and gains ""enchant creature put onto the battlefield with this Aura."" Put enchanted creature card onto the battlefield tapped under your control and attach this Aura to it."
+Elvish Champion,T4,easy,W2-S06,combat,,1,Other Elf creatures get +1/+1 and have forestwalk. (They can't be blocked as long as defending player controls a Forest.)
+Elvish Promenade,T4,easy,W2-S06,tokens,,1,Create a 1/1 green Elf Warrior creature token for each Elf you control.
 Entreat the Angels,T4,complex,W2-S09,tokens,miracle,2,Create X 4/4 white Angel creature tokens with flying.
-Expropriate,T4,complex,W2-S03,stack,extra turn;vote,3,"Council's dilemma — Starting with you, each player votes for time or money."
-Faith's Reward,T4,easy,W2-S02,graveyard,,1,Return to the battlefield all permanent cards in your graveyard that were put there from the battlefield this turn.
-"Feather, the Redeemed",T4,easy,W2-S03,graveyard,,2,"Whenever you cast an instant or sorcery spell that targets a creature you control, exile that card instead of putting it into your graveyard as it resolves."
-Fiend Hunter,T4,moderate,W2-S08,graveyard,,1,"When this creature enters, you may exile another target creature."
+Expropriate,T4,complex,W2-S05,stack,extra turn;vote,3,"Council's dilemma — Starting with you, each player votes for time or money."
+Faith's Reward,T4,easy,W2-S09,graveyard,,1,Return to the battlefield all permanent cards in your graveyard that were put there from the battlefield this turn.
+"Feather, the Redeemed",T4,easy,W2-S01,graveyard,,2,"Whenever you cast an instant or sorcery spell that targets a creature you control, exile that card instead of putting it into your graveyard as it resolves."
+Fiend Hunter,T4,easy,W2-S01,graveyard,,1,"When this creature enters, you may exile another target creature."
 Forerunner of the Empire,T4,easy,W2-S04,spells,,2,"When this creature enters, you may search your library for a Dinosaur card, reveal it, then shuffle and put that card on top."
-Forth Eorlingas!,T4,easy,W2-S07,combat,,2,Create X 2/2 red Human Knight creature tokens with trample and haste.
-Galadhrim Ambush,T4,easy,W2-S08,combat,,2,"Create X 1/1 green Elf Warrior creature tokens, where X is the number of attacking creatures."
-Gideon Blackblade,T4,moderate,W2-S05,walkers,,4,"During your turn, Gideon Blackblade is a 4/4 Human Soldier creature with indestructible that's still a planeswalker."
-"Gideon, Ally of Zendikar",T4,moderate,W2-S06,walkers,,3,"+1: Until end of turn, Gideon becomes a 5/5 Human Soldier Ally creature with indestructible that's still a planeswalker."
-"Gishath, Sun's Avatar",T4,easy,W2-S08,combat,,2,"Whenever Gishath deals combat damage to a player, reveal that many cards from the top of your library."
+Forth Eorlingas!,T4,easy,W2-S06,combat,,2,Create X 2/2 red Human Knight creature tokens with trample and haste.
+Galadhrim Ambush,T4,easy,W2-S06,combat,,2,"Create X 1/1 green Elf Warrior creature tokens, where X is the number of attacking creatures."
+Gideon Blackblade,T4,moderate,W2-S03,walkers,,4,"During your turn, Gideon Blackblade is a 4/4 Human Soldier creature with indestructible that's still a planeswalker."
+"Gideon, Ally of Zendikar",T4,moderate,W2-S04,walkers,,3,"+1: Until end of turn, Gideon becomes a 5/5 Human Soldier Ally creature with indestructible that's still a planeswalker."
+"Gishath, Sun's Avatar",T4,easy,W2-S06,combat,,2,"Whenever Gishath deals combat damage to a player, reveal that many cards from the top of your library."
 Goblin King,T4,easy,W2-S07,tokens,,1,Other Goblins get +1/+1 and have mountainwalk.
 Heat Shimmer,T4,easy,W2-S07,tokens,,1,"Create a token that's a copy of target creature, except it has haste and ""At the beginning of the end step, exile this token."""
-Hellrider,T4,easy,W2-S08,combat,,1,"Whenever a creature you control attacks, this creature deals 1 damage to the player or planeswalker it's attacking."
-Jarad's Orders,T4,easy,W2-S03,graveyard,,2,Search your library for up to two creature cards and reveal them.
+Hellrider,T4,easy,W2-S06,combat,,1,"Whenever a creature you control attacks, this creature deals 1 damage to the player or planeswalker it's attacking."
+Jarad's Orders,T4,easy,W2-S01,graveyard,,2,Search your library for up to two creature cards and reveal them.
 Kinjalli's Caller,T4,easy,W2-S04,spells,,1,Dinosaur spells you cast cost {1} less to cast.
-Knight of the Stampede,T4,easy,W2-S04,spells,,1,Dinosaur spells you cast cost {2} less to cast.
-Kodama of the East Tree,T4,easy,W2-S04,spells,,1,"Whenever another permanent you control enters, if it wasn't put onto the battlefield with this ability, you may put a permanent card with equal or lesser mana value from your hand onto the battlefield."
-Krark-Clan Ironworks,T4,easy,W2-S08,mana,,1,Sacrifice an artifact: Add {C}{C}.
+Knight of the Stampede,T4,easy,W2-S10,spells,,1,Dinosaur spells you cast cost {2} less to cast.
+Kodama of the East Tree,T4,easy,W2-S10,spells,,1,"Whenever another permanent you control enters, if it wasn't put onto the battlefield with this ability, you may put a permanent card with equal or lesser mana value from your hand onto the battlefield."
+Krark-Clan Ironworks,T4,easy,W2-S03,mana,,1,Sacrifice an artifact: Add {C}{C}.
 Kuldotha Forgemaster,T4,easy,W2-S07,tokens,,1,"{T}, Sacrifice three artifacts: Search your library for an artifact card, put it onto the battlefield, then shuffle."
-Legion Loyalist,T4,easy,W2-S08,combat,,1,"Battalion — Whenever this creature and at least two other creatures attack, creatures you control gain first strike and trample until end of turn and can't be blocked by creature tokens this turn."
-Leonin Relic-Warder,T4,easy,W2-S03,graveyard,,1,"When this creature enters, you may exile target artifact or enchantment."
-Lion Sash,T4,complex,W2-S08,graveyard,reconfigure,4,{W}: Exile target card from a graveyard.
-Metalwork Colossus,T4,easy,W2-S03,graveyard,,2,"This spell costs {X} less to cast, where X is the total mana value of noncreature artifacts you control."
-Muddle the Mixture,T4,promote,W2-S01,candidates,transmute,0,
-Myr Moonvessel,T4,easy,W2-S10,graveyard,,1,"When this creature dies, add {C}."
-Necromancy,T4,complex,W2-S03,stack,,4,You may cast this spell as though it had flash.
-"Nissa, Ascended Animist",T4,easy,W2-S06,walkers,,2,"+1: Create an X/X green Phyrexian Horror creature token, where X is Nissa's loyalty."
-"Nissa, Resurgent Animist",T4,moderate,W2-S03,mana,,2,"Then if this is the second time this ability has resolved this turn, reveal cards from the top of your library until you reveal an Elf or Elemental card."
-Oath of Ajani,T4,easy,W2-S04,walkers,,1,"When Oath of Ajani enters, put a +1/+1 counter on each creature you control."
-Oath of Gideon,T4,easy,W2-S04,walkers,,2,"When Oath of Gideon enters, create two 1/1 white Kor Ally creature tokens."
+Legion Loyalist,T4,easy,W2-S06,combat,,1,"Battalion — Whenever this creature and at least two other creatures attack, creatures you control gain first strike and trample until end of turn and can't be blocked by creature tokens this turn."
+Leonin Relic-Warder,T4,easy,W2-S01,graveyard,,1,"When this creature enters, you may exile target artifact or enchantment."
+Lion Sash,T4,complex,W2-S07,graveyard,reconfigure,4,{W}: Exile target card from a graveyard.
+Metalwork Colossus,T4,easy,W2-S02,graveyard,,2,"This spell costs {X} less to cast, where X is the total mana value of noncreature artifacts you control."
+Muddle the Mixture,T4,promote,W2-S05,candidates,transmute,0,
+Myr Moonvessel,T4,easy,W2-S02,graveyard,,1,"When this creature dies, add {C}."
+Necromancy,T4,moderate,W2-S05,stack,,4,You may cast this spell as though it had flash.
+"Nissa, Ascended Animist",T4,easy,W2-S01,walkers,,2,"+1: Create an X/X green Phyrexian Horror creature token, where X is Nissa's loyalty."
+"Nissa, Resurgent Animist",T4,easy,W2-S03,mana,,2,"Then if this is the second time this ability has resolved this turn, reveal cards from the top of your library until you reveal an Elf or Elemental card."
+Oath of Ajani,T4,easy,W2-S01,walkers,,1,"When Oath of Ajani enters, put a +1/+1 counter on each creature you control."
+Oath of Gideon,T4,easy,W2-S01,walkers,,2,"When Oath of Gideon enters, create two 1/1 white Kor Ally creature tokens."
 Oswald Fiddlebender,T4,easy,W2-S07,tokens,,2,"Magical Tinkering — {W}, {T}, Sacrifice an artifact: Search your library for an artifact card with mana value equal to 1 plus the sacrificed artifact's mana value, put it onto the battlefield, then shuffle."
-Otepec Huntmaster,T4,easy,W2-S05,spells,,2,Dinosaur spells you cast cost {1} less to cast.
-Palani's Hatcher,T4,moderate,W2-S02,combat,,3,Other Dinosaurs you control have haste.
-Phyrexia's Core,T4,easy,W2-S08,mana,,1,"{1}, {T}, Sacrifice an artifact: You gain 1 life."
-Pia and Kiran Nalaar,T4,easy,W2-S10,tokens,,2,"When Pia and Kiran Nalaar enters, create two 1/1 colorless Thopter artifact creature tokens with flying."
-Primal Amulet // Primal Wellspring,T4,moderate,W2-S05,walkers,,0,
-Protean Hulk,T4,easy,W2-S10,graveyard,,1,"When this creature dies, search your library for any number of creature cards with total mana value 6 or less, put them onto the battlefield, then shuffle."
-Pyromancer's Goggles,T4,easy,W2-S06,stack,,1,"When that mana is spent to cast a red instant or sorcery spell, copy that spell and you may choose new targets for the copy."
-Ranger-Captain of Eos,T4,easy,W2-S06,stack,,2,"When this creature enters, you may search your library for a creature card with mana value 1 or less, reveal it, put it into your hand, then shuffle."
-"Razaketh, the Foulblooded",T4,easy,W2-S02,combat,,1,"Pay 2 life, Sacrifice another creature: Search your library for a card, put that card into your hand, then shuffle."
-Reshape,T4,easy,W2-S10,tokens,,2,"As an additional cost to cast this spell, sacrifice an artifact."
-Retreat to Coralhelm,T4,moderate,W2-S01,spells,,4,Landfall — Whenever a land you control enters
-Roil Elemental,T4,easy,W2-S06,stack,,1,"Landfall — Whenever a land you control enters, you may gain control of target creature for as long as you control this creature."
-Runic Armasaur,T4,moderate,W2-S01,spells,,1,"Whenever an opponent activates an ability of a creature or land that isn't a mana ability, you may draw a card."
-Sakura-Tribe Scout,T4,easy,W2-S05,spells,,1,{T}: You may put a land card from your hand onto the battlefield.
-Salvager of Ruin,T4,easy,W2-S10,graveyard,,2,Sacrifice this creature: Choose target permanent card in your graveyard that was put there from the battlefield this turn.
-Savage Stomp,T4,moderate,W2-S10,tokens,,3,This spell costs {2} less to cast if it targets a Dinosaur you control.
-Second Sunrise,T4,easy,W2-S10,graveyard,,1,"Each player returns to the battlefield all artifact, creature, enchantment, and land cards in their graveyard that were put there from the battlefield this turn."
-Semblance Anvil,T4,moderate,W2-S01,spells,,2,"Imprint — When this artifact enters, you may exile a nonland card from your hand."
-"Sheoldred, Whispering One",T4,complex,W2-S08,graveyard,swampwalk,3,Swampwalk (This creature can't be blocked as long as defending player controls a Swamp.)
-Skyshroud Ranger,T4,easy,W2-S05,spells,,2,{T}: You may put a land card from your hand onto the battlefield.
-Summer Bloom,T4,easy,W2-S08,mana,,1,You may play up to three additional lands this turn.
-Swarm Intelligence,T4,easy,W2-S03,stack,,2,"Whenever you cast an instant or sorcery spell, you may copy that spell."
-"Tatyova, Steward of Tides",T4,easy,W2-S05,spells,,2,"Whenever a land you control enters, if you control seven or more lands, up to one target land you control becomes a 3/3 Elemental creature with haste."
-Thunderherd Migration,T4,easy,W2-S01,spells,,1,"As an additional cost to cast this spell, reveal a Dinosaur card from your hand or pay {1}."
-Treasonous Ogre,T4,moderate,W2-S02,combat,dethrone,1,Pay 3 life: Add {R}.
-Tribute Mage,T4,easy,W2-S01,spells,,1,"When this creature enters, you may search your library for an artifact card with mana value 2, reveal that card, put it into your hand, then shuffle."
-Triplicate Titan,T4,easy,W2-S08,graveyard,,1,"When this creature dies, create a 3/3 colorless Golem artifact creature token with flying, a 3/3 colorless Golem artifact creature token with vigilance, and a 3/3 colorless Golem artifact creature token with trample."
-Trumpeting Carnosaur,T4,moderate,W2-S01,combat,discover,2,"When this creature enters, discover 5."
-Urza's Bauble,T4,moderate,W2-S09,tokens,,2,"{T}, Sacrifice this artifact: Look at a card at random in target player's hand."
+Otepec Huntmaster,T4,easy,W2-S10,spells,,2,Dinosaur spells you cast cost {1} less to cast.
+Palani's Hatcher,T4,moderate,W2-S06,combat,,3,Other Dinosaurs you control have haste.
+Phyrexia's Core,T4,easy,W2-S03,mana,,1,"{1}, {T}, Sacrifice an artifact: You gain 1 life."
+Pia and Kiran Nalaar,T4,easy,W2-S09,tokens,,2,"When Pia and Kiran Nalaar enters, create two 1/1 colorless Thopter artifact creature tokens with flying."
+Primal Amulet // Primal Wellspring,T4,easy,W2-S01,walkers,,0,
+Protean Hulk,T4,easy,W2-S02,graveyard,,1,"When this creature dies, search your library for any number of creature cards with total mana value 6 or less, put them onto the battlefield, then shuffle."
+Pyromancer's Goggles,T4,easy,W2-S05,stack,,1,"When that mana is spent to cast a red instant or sorcery spell, copy that spell and you may choose new targets for the copy."
+Ranger-Captain of Eos,T4,easy,W2-S05,stack,,2,"When this creature enters, you may search your library for a creature card with mana value 1 or less, reveal it, put it into your hand, then shuffle."
+"Razaketh, the Foulblooded",T4,easy,W2-S06,combat,,1,"Pay 2 life, Sacrifice another creature: Search your library for a card, put that card into your hand, then shuffle."
+Reshape,T4,easy,W2-S09,tokens,,2,"As an additional cost to cast this spell, sacrifice an artifact."
+Retreat to Coralhelm,T4,moderate,W2-S08,spells,,4,Landfall — Whenever a land you control enters
+Roil Elemental,T4,easy,W2-S05,stack,,1,"Landfall — Whenever a land you control enters, you may gain control of target creature for as long as you control this creature."
+Runic Armasaur,T4,easy,W2-S10,spells,,1,"Whenever an opponent activates an ability of a creature or land that isn't a mana ability, you may draw a card."
+Sakura-Tribe Scout,T4,easy,W2-S08,spells,,1,{T}: You may put a land card from your hand onto the battlefield.
+Salvager of Ruin,T4,easy,W2-S02,graveyard,,2,Sacrifice this creature: Choose target permanent card in your graveyard that was put there from the battlefield this turn.
+Savage Stomp,T4,moderate,W2-S09,tokens,,3,This spell costs {2} less to cast if it targets a Dinosaur you control.
+Second Sunrise,T4,easy,W2-S07,graveyard,,1,"Each player returns to the battlefield all artifact, creature, enchantment, and land cards in their graveyard that were put there from the battlefield this turn."
+Semblance Anvil,T4,easy,W2-S08,spells,,2,"Imprint — When this artifact enters, you may exile a nonland card from your hand."
+"Sheoldred, Whispering One",T4,complex,W2-S07,graveyard,swampwalk,3,Swampwalk (This creature can't be blocked as long as defending player controls a Swamp.)
+Skyshroud Ranger,T4,easy,W2-S08,spells,,2,{T}: You may put a land card from your hand onto the battlefield.
+Summer Bloom,T4,easy,W2-S05,mana,,1,You may play up to three additional lands this turn.
+Swarm Intelligence,T4,easy,W2-S05,stack,,2,"Whenever you cast an instant or sorcery spell, you may copy that spell."
+"Tatyova, Steward of Tides",T4,easy,W2-S08,spells,,2,"Whenever a land you control enters, if you control seven or more lands, up to one target land you control becomes a 3/3 Elemental creature with haste."
+Thunderherd Migration,T4,easy,W2-S08,spells,,1,"As an additional cost to cast this spell, reveal a Dinosaur card from your hand or pay {1}."
+Treasonous Ogre,T4,moderate,W2-S06,combat,dethrone,1,Pay 3 life: Add {R}.
+Tribute Mage,T4,easy,W2-S08,spells,,1,"When this creature enters, you may search your library for an artifact card with mana value 2, reveal that card, put it into your hand, then shuffle."
+Triplicate Titan,T4,easy,W2-S07,graveyard,,1,"When this creature dies, create a 3/3 colorless Golem artifact creature token with flying, a 3/3 colorless Golem artifact creature token with vigilance, and a 3/3 colorless Golem artifact creature token with trample."
+Trumpeting Carnosaur,T4,moderate,W2-S08,combat,discover,2,"When this creature enters, discover 5."
+Urza's Bauble,T4,easy,W2-S09,tokens,,2,"{T}, Sacrifice this artifact: Look at a card at random in target player's hand."
 Vivien Reid,T4,complex,W2-S04,walkers,,5,+1: Look at the top four cards of your library.
-"Vivien, Monsters' Advocate",T4,moderate,W2-S05,walkers,,3,+1: Create a 3/3 green Beast creature token.
-Walking Atlas,T4,easy,W2-S01,spells,,1,{T}: You may put a land card from your hand onto the battlefield.
-Wurmcoil Engine,T4,easy,W2-S08,graveyard,,1,"When this creature dies, create a 3/3 colorless Phyrexian Wurm artifact creature token with deathtouch and a 3/3 colorless Phyrexian Wurm artifact creature token with lifelink."
-"Zacama, Primal Calamity",T4,moderate,W2-S02,combat,,4,"When Zacama enters, if you cast it, untap all lands you control."
+"Vivien, Monsters' Advocate",T4,moderate,W2-S03,walkers,,3,+1: Create a 3/3 green Beast creature token.
+Walking Atlas,T4,easy,W2-S08,spells,,1,{T}: You may put a land card from your hand onto the battlefield.
+Wurmcoil Engine,T4,easy,W2-S07,graveyard,,1,"When this creature dies, create a 3/3 colorless Phyrexian Wurm artifact creature token with deathtouch and a 3/3 colorless Phyrexian Wurm artifact creature token with lifelink."
+"Zacama, Primal Calamity",T4,moderate,W2-S06,combat,,4,"When Zacama enters, if you cast it, untap all lands you control."

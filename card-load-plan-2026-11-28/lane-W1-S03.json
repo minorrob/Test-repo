@@ -1,11 +1,11 @@
 {
  "schema": "library-load-lane@1",
  "lane": "W1-S03",
- "theme": "lands & mana + graveyard & recursion",
- "label": "Card load 2026-11-28, W1-S03: lands & mana + graveyard & recursion",
+ "theme": "lands & mana + combat & equipment",
+ "label": "Card load 2026-11-28, W1-S03: lands & mana + combat & equipment",
  "source": {
   "handoff": "crankmagic-engine-card-load-handoff-2026-11-28.md",
-  "engine": "main fa7091a2",
+  "engine": "CrankHub/crankmagic main fa7091a2",
   "tiers": [
    "T1",
    "T2"
@@ -23,25 +23,7 @@
    ],
    "gaps": [
     "Splice onto Arcane {1}{R} (As you cast an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)"
-   ],
-   "forgeMissing": [
-    "keyword:Splice(not declared)"
    ]
-  },
-  {
-   "name": "Blood Fountain",
-   "tier": "T1",
-   "band": "B",
-   "theme": "graveyard",
-   "compiler": "unknown",
-   "mechanics": [
-    "blood token"
-   ],
-   "gaps": [
-    "When this artifact enters, create a Blood token. (It's an artifact with \"{1}, {T}, Discard a card, Sacrifice this token: Draw a card.\")",
-    "{3}{B}, {T}, Sacrifice this artifact: Return up to two target creature cards from your graveyard to your hand."
-   ],
-   "forgeMissing": null
   },
   {
    "name": "Ni'Var Science Academy",
@@ -55,23 +37,7 @@
     "choose one —",
     "• Target creature gains flying until end of turn.",
     "• Surveil 1."
-   ],
-   "forgeMissing": null
-  },
-  {
-   "name": "Oracle of Tragedy",
-   "tier": "T1",
-   "band": "B",
-   "theme": "graveyard",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "When this creature enters or dies",
-    "choose one —",
-    "• Draw a card, then discard a card.",
-    "• Shuffle up to four target cards with mana value 3 or greater from your graveyard into your library."
-   ],
-   "forgeMissing": null
+   ]
   },
   {
    "name": "Sokenzan, Crucible of Defiance",
@@ -84,8 +50,7 @@
     "Channel — {3}{R}, Discard this card: Create two 1/1 colorless Spirit creature tokens.",
     "They gain haste until end of turn.",
     "This ability costs {1} less to activate for each legendary creature you control."
-   ],
-   "forgeMissing": []
+   ]
   },
   {
    "name": "Theorist's Sanctum",
@@ -98,77 +63,18 @@
     "As this land enters, you may behold a Jace.",
     "If you don't, this land enters tapped. (To behold a Jace, choose a Jace you control or reveal a Jace card from your hand.)",
     "{2}{U}, {T}: Empower Jace 2."
-   ],
-   "forgeMissing": null
+   ]
   },
   {
-   "name": "Bloodline Necromancer",
+   "name": "Solve the Equation",
    "tier": "T1",
    "band": "A",
-   "theme": "graveyard",
+   "theme": "spells",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "When this creature enters, you may return target Vampire or Wizard creature card from your graveyard to the battlefield."
-   ],
-   "forgeMissing": null
-  },
-  {
-   "name": "Blue Sun's Zenith",
-   "tier": "T1",
-   "band": "A",
-   "theme": "graveyard",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "Target player draws X cards."
-   ],
-   "forgeMissing": []
-  },
-  {
-   "name": "Docent of Perfection",
-   "tier": "T1",
-   "band": "A",
-   "theme": "walkers",
-   "compiler": "structure",
-   "mechanics": [],
-   "gaps": [],
-   "forgeMissing": []
-  },
-  {
-   "name": "Expansion // Explosion",
-   "tier": "T1",
-   "band": "A",
-   "theme": "walkers",
-   "compiler": "structure",
-   "mechanics": [],
-   "gaps": [],
-   "forgeMissing": []
-  },
-  {
-   "name": "Goblin Sharpshooter",
-   "tier": "T1",
-   "band": "A",
-   "theme": "graveyard",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "Whenever a creature dies, untap this creature."
-   ],
-   "forgeMissing": null
-  },
-  {
-   "name": "Snapcaster Mage",
-   "tier": "T1",
-   "band": "A",
-   "theme": "graveyard",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "When this creature enters, target instant or sorcery card in your graveyard gains flashback until end of turn.",
-    "The flashback cost is equal to its mana cost. (You may cast that card from your graveyard for its flashback cost. Then exile it.)"
-   ],
-   "forgeMissing": []
+    "Search your library for an instant or sorcery card, reveal it, put it into your hand, then shuffle."
+   ]
   },
   {
    "name": "Spellseeker",
@@ -179,8 +85,18 @@
    "mechanics": [],
    "gaps": [
     "When this creature enters, you may search your library for an instant or sorcery card with mana value 2 or less, reveal it, put it into your hand, then shuffle."
-   ],
-   "forgeMissing": []
+   ]
+  },
+  {
+   "name": "Stonybrook Banneret",
+   "tier": "T1",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Merfolk spells and Wizard spells you cast cost {1} less to cast."
+   ]
   },
   {
    "name": "Turnabout",
@@ -192,8 +108,7 @@
    "gaps": [
     "Choose artifact, creature, or land.",
     "Tap all untapped permanents of the chosen type target player controls, or untap all tapped permanents of that type that player controls."
-   ],
-   "forgeMissing": null
+   ]
   },
   {
    "name": "Vedalken Aethermage",
@@ -205,8 +120,7 @@
    "gaps": [
     "When this creature enters, return target Sliver to its owner's hand.",
     "Wizardcycling {3} ({3}, Discard this card: Search your library for a Wizard card, reveal it, put it into your hand, then shuffle.)"
-   ],
-   "forgeMissing": null
+   ]
   },
   {
    "name": "Flamekin Village",
@@ -219,97 +133,90 @@
     "As this land enters, you may reveal an Elemental card from your hand.",
     "If you don't, this land enters tapped.",
     "{R}, {T}: Target creature gains haste until end of turn."
-   ],
-   "forgeMissing": null
+   ]
   },
   {
-   "name": "Gluttonous Guest",
+   "name": "Hexplate Wallbreaker",
    "tier": "T2",
    "band": "B",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "For Mirrodin! (When this Equipment enters, create a 2/2 red Rebel creature token, then attach this to it.)",
+    "Whenever equipped creature attacks, if it's the first combat phase of the turn, untap each attacking creature.",
+    "After this phase, there is an additional combat phase.",
+    "Equip {3}{R}"
+   ]
+  },
+  {
+   "name": "World at War",
+   "tier": "T2",
+   "band": "B",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "After the second main phase this turn, there's an additional combat phase followed by an additional main phase.",
+    "At the beginning of that combat, untap all creatures that attacked this turn."
+   ]
+  },
+  {
+   "name": "Assault Strobe",
+   "tier": "T2",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Target creature gains double strike until end of turn. (It deals both first-strike and regular combat damage.)"
+   ]
+  },
+  {
+   "name": "Combat Celebrant",
+   "tier": "T2",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "If this creature hasn't been exerted this turn, you may exert it as it attacks.",
+    "When you do, untap all other creatures you control and after this phase, there is an additional combat phase. (An exerted creature won't untap during your next untap step.)"
+   ]
+  },
+  {
+   "name": "Dwynen, Gilt-Leaf Daen",
+   "tier": "T2",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever Dwynen attacks, you gain 1 life for each attacking Elf you control."
+   ]
+  },
+  {
+   "name": "Juniper Order Ranger",
+   "tier": "T2",
+   "band": "A",
    "theme": "tokens",
    "compiler": "unknown",
-   "mechanics": [
-    "blood token"
-   ],
+   "mechanics": [],
    "gaps": [
-    "When this creature enters, create a Blood token. (It's an artifact with \"{1}, {T}, Discard a card, Sacrifice this token: Draw a card.\")",
-    "Whenever you sacrifice a Blood token, you gain 1 life."
-   ],
-   "forgeMissing": null
+    "Whenever another creature you control enters, put a +1/+1 counter on that creature and a +1/+1 counter on this creature."
+   ]
   },
   {
-   "name": "Cantankerous Keepers",
+   "name": "Leaf-Crowned Visionary",
    "tier": "T2",
    "band": "A",
-   "theme": "graveyard",
+   "theme": "tokens",
    "compiler": "unknown",
    "mechanics": [],
    "gaps": [
-    "Affinity for Elves (This spell costs {1} less to cast for each Elf you control.)",
-    "When this creature enters, mill four cards, then put all Elf cards from among them into your hand."
-   ],
-   "forgeMissing": null
-  },
-  {
-   "name": "D'Vana Tendi, Optimistic Ensign",
-   "tier": "T2",
-   "band": "A",
-   "theme": "graveyard",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "{3}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)"
-   ],
-   "forgeMissing": null
-  },
-  {
-   "name": "Desolation of Smaug",
-   "tier": "T2",
-   "band": "A",
-   "theme": "spells",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "Add four mana in any combination of colors.",
-    "Spend this mana only to cast Dragon spells."
-   ],
-   "forgeMissing": null
-  },
-  {
-   "name": "Glorybringer",
-   "tier": "T2",
-   "band": "A",
-   "theme": "combat",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "You may exert this creature as it attacks.",
-    "When you do, it deals 4 damage to target non-Dragon creature an opponent controls. (An exerted creature won't untap during your next untap step.)"
-   ],
-   "forgeMissing": null
-  },
-  {
-   "name": "Grafted Exoskeleton",
-   "tier": "T2",
-   "band": "A",
-   "theme": "combat",
-   "compiler": "unknown",
-   "mechanics": [],
-   "gaps": [
-    "Equipped creature gets +2/+2 and has infect. (It deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)",
-    "Whenever this Equipment becomes unattached from a permanent, sacrifice that permanent."
-   ],
-   "forgeMissing": null
-  },
-  {
-   "name": "Leader's Talent",
-   "tier": "T2",
-   "band": "A",
-   "theme": "walkers",
-   "compiler": "structure",
-   "mechanics": [],
-   "gaps": [],
-   "forgeMissing": null
+    "Whenever you cast an Elf spell, you may pay {G}.",
+    "If you do, draw a card."
+   ]
   },
   {
    "name": "New Generation's Technique",
@@ -320,8 +227,30 @@
    "mechanics": [],
    "gaps": [
     "Sneak {2}{G} (You may cast this spell for {2}{G} if you also return an unblocked attacker you control to hand during the declare blockers step.)"
-   ],
-   "forgeMissing": null
+   ]
+  },
+  {
+   "name": "Pet Avengers",
+   "tier": "T2",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Power-up — {6}{G}: Put a +1/+1 counter on this creature and create a 3/2 white Hero creature token with vigilance. (Activate each power-up ability only once. Reduce the cost by its mana cost if it entered this turn.)"
+   ]
+  },
+  {
+   "name": "Rith, Liberated Primeval",
+   "tier": "T2",
+   "band": "A",
+   "theme": "tokens",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Other Dragons you control have ward {2}.",
+    "At the beginning of your end step, if a creature or planeswalker an opponent controlled was dealt excess damage this turn, create a 4/4 red Dragon creature token with flying."
+   ]
   },
   {
    "name": "Savage Ventmaw",
@@ -333,18 +262,41 @@
    "gaps": [
     "Whenever this creature attacks, add {R}{R}{R}{G}{G}{G}.",
     "Until end of turn, you don't lose this mana as steps and phases end."
-   ],
-   "forgeMissing": []
+   ]
   },
   {
-   "name": "Two-Handed Axe",
+   "name": "Sword of Fire and Ice",
    "tier": "T2",
    "band": "A",
-   "theme": "walkers",
-   "compiler": "structure",
+   "theme": "combat",
+   "compiler": "unknown",
    "mechanics": [],
-   "gaps": [],
-   "forgeMissing": []
+   "gaps": [
+    "Whenever equipped creature deals combat damage to a player, this Equipment deals 2 damage to any target and you draw a card."
+   ]
+  },
+  {
+   "name": "Sword of Truth and Justice",
+   "tier": "T2",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "Whenever equipped creature deals combat damage to a player, put a +1/+1 counter on a creature you control, then proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)"
+   ]
+  },
+  {
+   "name": "Tenza, Godo's Maul",
+   "tier": "T2",
+   "band": "A",
+   "theme": "combat",
+   "compiler": "unknown",
+   "mechanics": [],
+   "gaps": [
+    "As long as it's legendary, it gets an additional +2/+2.",
+    "As long as it's red, it has trample."
+   ]
   }
  ],
  "review": []
